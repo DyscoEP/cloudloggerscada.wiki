@@ -2,13 +2,13 @@
 
 
 
-CloudLoggerSCADA™ API REST
-v.1.0 alpha
+# CloudLoggerSCADA™ API REST
+# v.1.0 alpha
 
 
  
 
-Actualizaciones
+# Actualizaciones
 
 FECHA	CONCEPTO	ACTUALIZADO POR:	REVISIÓN	REVISADO POR:
 19/04/2017	Especificación Inicial	Esteban Valles Sánchez	13	Esteban Valles Sánchez
