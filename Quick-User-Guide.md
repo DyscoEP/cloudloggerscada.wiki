@@ -6,7 +6,7 @@
 
 Para comenzar a utilizar el sistema CloudLoggerSCADA™ será necesario acceder a la URL proporcionada por parte del Administrador del Sistema o por el área de ventas. Regularmente tendrá la siguiente denominación:
 
-      [https://clientname.cloudloggerscada.net/](https://clientname.cloudloggerscada.net/)
+      [Página personal de CLS](https://clientname.cloudloggerscada.net/)
 
 La URL es personalizada y exclusiva para cliente al cual fue proporcionada.
 
