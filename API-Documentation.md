@@ -282,7 +282,7 @@ En donde el API REST emitiría la siguiente respuesta:
 
 Esta respuesta contiene la cantidad total de alarmas activas en el sistema CloudLoggerSCADA™.
 
-###Función "tags"
+### Función "tags"
 
 Esta función nos permite realizar una consulta de los valores en  un tag específico listando todos los devices que contengan este tag. La función “tags” también nos otorga mediante un parámetro “DT” la consulta del nombre del device y la descripción del tag.
 
@@ -330,7 +330,11 @@ Dentro de la respuesta generada por la API REST tendremos las coordenadas de los
 
 La URL de la ubicación en “Google Maps” emitida por la API contiene un formato con el cual no es posible acceder directamente a este mismo. Es necesario hacerle un ajuste en las diagonales “\/” convirtiéndolas en solo “/” o bien “\” para que la URL sea válida y podamos acceder la ubicación.
 
+
+
 ***
+
+
 
 ## Módulo: "Informes"
 
@@ -390,7 +394,7 @@ La URL del reporte emitida por la API contiene un formato con el cual no es posi
 
 
 
-##Consideraciones Generales de Utilización
+## Consideraciones Generales de Utilización
 
 El API REST de CloudLoggerSCADA™ permite un número ilimitado y sin control de conexiones, por lo que el usuario debe de considerar esto en el momento de diseñar su servicio, interface y/o aplicación.
 
@@ -403,7 +407,7 @@ Es recomendable llevar a cabo únicamente las solicitudes necesarias a fin de no
 
 
 
-####The CloudLoggerSCADA™ and Dysco is a trade mark and service mark of Dynamic Software-Based Controls.
+#### The CloudLoggerSCADA™ and Dysco is a trade mark and service mark of Dynamic Software-Based Controls.
 All other marks are the property of their respective owners. © 2017 Dynamic Software-Based Controls, All rights reserved.
 
 
