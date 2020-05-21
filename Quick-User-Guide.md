@@ -18,9 +18,17 @@ https://clientname.cloudloggerscada.net/
 
 # 2. Seleccionar tipo de sistema
 
-<p aling="center">Una vez que nos encontremos en la plataforma, observaremos la interfaz de inicio de sesión. Dentro de esta interfaz nosotros tenemos la posibilidad de ingresar mediante cuatro Versiones diferentes del sistema. La versión Original o Completa del sistema, la versión HMI (Para Smart TVs), la Versión Teléfonos y Tabletas, y la versión Facebook Messenger Operator.</p> 
+<p aling="center">
 
-<p aling="center">Por defecto el sistema nos muestra el acceso a la versión Normal de CloudLoggerSCADA™. En la parte Inferior del formulario de inicio de sesión podremos acceder a cualquiera de las otras dos Versiones del sistema.</p>
+Una vez que nos encontremos en la plataforma, observaremos la interfaz de inicio de sesión. Dentro de esta interfaz nosotros tenemos la posibilidad de ingresar mediante cuatro Versiones diferentes del sistema. La versión Original o Completa del sistema, la versión HMI (Para Smart TVs), la Versión Teléfonos y Tabletas, y la versión Facebook Messenger Operator.
+
+</p> 
+
+<p aling="center">
+
+Por defecto el sistema nos muestra el acceso a la versión Normal de CloudLoggerSCADA™. En la parte Inferior del formulario de inicio de sesión podremos acceder a cualquiera de las otras dos Versiones del sistema.
+
+</p>
 
 
 <p align="center">
@@ -37,7 +45,11 @@ https://clientname.cloudloggerscada.net/
 
 # 3. Acceder al sistema usando el método correspondiente
 
-<p aling="center">Para el acceso al sistema mediante la versión Normal, Telefonos y Tabletas, o Modo HMI, únicamente debemos introducir las claves de acceso proporcionadas por el administrador y hacer clic en el botón de Log In.</p>
+<p aling="center">
+
+Para el acceso al sistema mediante la versión Normal, Telefonos y Tabletas, o Modo HMI, únicamente debemos introducir las claves de acceso proporcionadas por el administrador y hacer clic en el botón de Log In.
+
+</p>
 
 
 <p align="center">
@@ -58,10 +70,13 @@ https://clientname.cloudloggerscada.net/
 
 ***
 
-<p aling="center">Para el caso de Facebook Messenger Operator deberá consultar la documentación correspondiente desde el portal de Soporte CloudLoggerSCADA™ desde la siguiente liga http://support.dysco-automation.com/. Cabe mencionar que dicha versión estará disponible una vez que el Usuario cuente con un Código de Atención para dicho servicio.</p>
+<p aling="center">
+
+Para el caso de Facebook Messenger Operator deberá consultar la documentación correspondiente desde el portal de Soporte CloudLoggerSCADA™ desde la siguiente liga http://support.dysco-automation.com/. Cabe mencionar que dicha versión estará disponible una vez que el Usuario cuente con un Código de Atención para dicho servicio.
+
+</p>
 
 
-***
 
 # 4. Aceptar petición de ubicación
 
@@ -92,33 +107,54 @@ Esto con la finalidad de garantizar la seguridad del manejo de la información a
 
 ***
 
-<p aling="center">Haciendo clic sobre el Candado a un lado de la URL y posteriormente cambiando la configuración de Ubicación de “Bloqueado” a “Permitido”.</p>
+<p aling="center">
+
+Haciendo clic sobre el Candado a un lado de la URL y posteriormente cambiando la configuración de Ubicación de “Bloqueado” a “Permitido”.
+
+</p>
 
 
 ***
 
 # 5. Uso de CloudLoggerSCADA™
 
-<p aling="center">Ya que tengamos los pasos anteriores podremos hacer uso del sistema de conforme a los conocimientos adquiridos en la guía de usuario o en capacitaciones proporcionadas por el equipo de Desarrollo y Soporte CloudLoggerSCADA™.</p>
+<p aling="center">
 
-<p aling="center">Para más información acerca del sistema CloudLoggerSCADA™ puede consultarla desde el sitio http://cloudloggerscada.dyscoep.com/.</p>
+Ya que tengamos los pasos anteriores podremos hacer uso del sistema de conforme a los conocimientos adquiridos en la guía de usuario o en capacitaciones proporcionadas por el equipo de Desarrollo y Soporte CloudLoggerSCADA™.
 
-<p aling="center">En caso de surgir dudas adicionales, contacte con el equipo de soporte CloudLoggerSCADA™.</p>
+</p>
+
+<p aling="center">
+
+Para más información acerca del sistema CloudLoggerSCADA™ puede consultarla desde el sitio http://cloudloggerscada.dyscoep.com/.
+
+</p>
+
+<p aling="center">
+
+En caso de surgir dudas adicionales, contacte con el equipo de soporte CloudLoggerSCADA™.
+
+</p>
 
 
-***
 
 # 6. Certificado de Seguridad SSL
 
-<p aling="center">Nuestro sistema cuenta con un certificado de seguridad SSL con acceso mediante el protocolo HTTPS. Esto permite al usuario una navegación y uso de información de forma segura ya que esta se mantiene siempre cifrada a un nivel de 2048 bits el cual con la tecnología actual es prácticamente imposible descifrar la información que se maneje entre Cliente-Servidor.</p>
+<p aling="center">
 
+Nuestro sistema cuenta con un certificado de seguridad SSL con acceso mediante el protocolo HTTPS. Esto permite al usuario una navegación y uso de información de forma segura ya que esta se mantiene siempre cifrada a un nivel de 2048 bits el cual con la tecnología actual es prácticamente imposible descifrar la información que se maneje entre Cliente-Servidor.
 
-***
+</p>
+
 
 
 # 7. Súper cuenta de acceso "root"
 
-<p aling="center">La Super Cuenta de acceso “root” es aquella utilizada únicamente por Dysco EP, y el administrador del Usuario Final. Esta tiene acceso a todas las funciones del sistema CloudLoggerSCADA™. El acceso a esta cuenta será proporcionado una vez activo el sistema.</p>
+<p aling="center">
+
+La Super Cuenta de acceso “root” es aquella utilizada únicamente por Dysco EP, y el administrador del Usuario Final. Esta tiene acceso a todas las funciones del sistema CloudLoggerSCADA™. El acceso a esta cuenta será proporcionado una vez activo el sistema.
+
+</p>
 
 
 
