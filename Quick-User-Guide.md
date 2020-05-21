@@ -42,12 +42,10 @@ Para el acceso al sistema mediante la versión Normal, Telefonos y Tabletas, o M
  
 <img src="https://epmex.org/news/wp-content/uploads/2020/05/Image_2.png" title="Portada vesión móvil a CloudLoggerSCADA™">
 <div align="center"><b><big>Pantalla de acceso a la versión Cell Phone and Tablet Version y Facebook Messenger Operator de CloudLoggerSCADA™.</big></b></div>
-
-<img src="https://epmex.org/news/wp-content/uploads/2020/05/Image_3.png" title="Portada versión celular y tablet de CloudLoggerSCADA™">
-<div align="center"><b><big>Pantalla de acceso a la versión Full de CloudLoggerSCADA™.</big></b></div>
  
 </p>
 
+***
 
 <p align="center">
 
@@ -56,6 +54,7 @@ Para el acceso al sistema mediante la versión Normal, Telefonos y Tabletas, o M
  
 </p>
 
+***
 
 Para el caso de Facebook Messenger Operator deberá consultar la documentación correspondiente desde el portal de Soporte CloudLoggerSCADA™ desde la siguiente liga http://support.dysco-automation.com/. Cabe mencionar que dicha versión estará disponible una vez que el Usuario cuente con un Código de Atención para dicho servicio.
 
@@ -74,6 +73,7 @@ Esto con la finalidad de garantizar la seguridad del manejo de la información a
  
 </p>
 
+***
 
 En caso de haber rechazado o bloqueado la petición de ubicación, dado que es necesario aceptarla para acceder al sistema, podremos habilitarlo de la siguiente manera:
 
@@ -84,6 +84,7 @@ En caso de haber rechazado o bloqueado la petición de ubicación, dado que es n
  
 </p>
 
+***
 
 Haciendo clic sobre el Candado a un lado de la URL y posteriormente cambiando la configuración de Ubicación de “Bloqueado” a “Permitido”.
 
