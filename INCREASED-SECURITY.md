@@ -35,6 +35,6 @@ Actualmente tenemos 2 clases de ataques a los que CloudLoggerSCADA puede estar e
 
 ## CONTEXTO EN MÉXICO Y LA INDUSTRIA PETROLERA NACIONAL
 
-En términos globales siempre han existido los ataques por parte de hackers, no es una novedad, sin embargo, recientemente en México, ha habido ataques a Pemex pilar de la industria petrolera nacional e incluso a la Secretaria de Hacienda, esto revela que cualquier sistema está expuesto. Dado este panorama y en un esfuerzo para brindar a nuestros clientes y clientes finales el mayor % de seguridad en su información implementamos la seguridad incrementada en nuestra plataforma CloudLoggerSCADA, nuestro objetivo es que nuestros clientes y usuarios tengan la certeza y confíen en que cuentan con todos los mecanismos para reducir al máximo 
+En términos globales siempre han existido los ataques por parte de hackers, no es una novedad, sin embargo, recientemente en México, ha habido ataques a Pemex pilar de la industria petrolera nacional e incluso a la Secretaría de Hacienda, esto revela que cualquier sistema está expuesto. Dado este panorama y en un esfuerzo para brindar a nuestros clientes y clientes finales el mayor % de seguridad en su información implementamos la seguridad incrementada en nuestra plataforma CloudLoggerSCADA, nuestro objetivo es que nuestros clientes y usuarios tengan la certeza y confíen en que cuentan con todos los mecanismos para reducir al máximo posible el riesgo de un ataque y la vulneración de su información.
 
 
