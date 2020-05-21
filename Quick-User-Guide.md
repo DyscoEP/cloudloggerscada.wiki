@@ -20,7 +20,7 @@ Una vez que nos encontremos en la plataforma, observaremos la interfaz de inicio
 
 Por defecto el sistema nos muestra el acceso a la versión Normal de CloudLoggerSCADA™. En la parte Inferior del formulario de inicio de sesión podremos acceder a cualquiera de las otras dos Versiones del sistema.
 
-![Portada ingreso a CloudLoggerSCADA](file:///C:/Users/Acceso/Pictures/Image_1.png)
+![Portada ingreso a CloudLoggerSCADA](https://epmex.org/news/wp-content/uploads/2020/05/Image_1.png)
 
 ***
 
