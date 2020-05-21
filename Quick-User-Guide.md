@@ -28,7 +28,7 @@ Por defecto el sistema nos muestra el acceso a la versión Normal de CloudLogger
 
 Para el acceso al sistema mediante la versión Normal, Telefonos y Tabletas, o Modo HMI, únicamente debemos introducir las claves de acceso proporcionadas por el administrador y hacer clic en el botón de Log In.
 
-(dos imagenes)
+![](https://epmex.org/news/wp-content/uploads/2020/05/Image_2.png)   ![](https://epmex.org/news/wp-content/uploads/2020/05/Image_3.png)
 
 Para el caso de Facebook Messenger Operator deberá consultar la documentación correspondiente desde el portal de Soporte CloudLoggerSCADA™ desde la siguiente liga http://support.dysco-automation.com/. Cabe mencionar que dicha versión estará disponible una vez que el Usuario cuente con un Código de Atención para dicho servicio.
 
@@ -40,11 +40,11 @@ Para el caso de Facebook Messenger Operator deberá consultar la documentación 
 Previo a nuestro inicio de sesión es necesario aceptar la petición de ubicación por parte del navegador. De lo contrario el sistema negara el acceso hasta que la ubicación sea aceptada.
 Esto con la finalidad de garantizar la seguridad del manejo de la información a la que se dispone a accesar y a su vez que no existan accesos no deseados y mal uso de la información a la que tendrá acceso.
 
-(una imagen)
+!()[https://epmex.org/news/wp-content/uploads/2020/05/Image_4.png]
 
 En caso de haber rechazado o bloqueado la petición de ubicación, dado que es necesario aceptarla para acceder al sistema, podremos habilitarlo de la siguiente manera:
 
-(imagen)
+![](https://epmex.org/news/wp-content/uploads/2020/05/Image_5.png)
 
 Haciendo clic sobre el Candado a un lado de la URL y posteriormente cambiando la configuración de Ubicación de “Bloqueado” a “Permitido”.
 
