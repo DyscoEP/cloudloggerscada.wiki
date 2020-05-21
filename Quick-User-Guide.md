@@ -4,7 +4,9 @@
 
 # 1. Ingresar URL de acceso en el navegador
 
-<p aling="center">Para comenzar a utilizar el sistema CloudLoggerSCADA™ será necesario acceder a la URL proporcionada por parte del Administrador del Sistema o por el área de ventas. Regularmente tendrá la siguiente denominación:</p> 
+<p aling="center">
+Para comenzar a utilizar el sistema CloudLoggerSCADA™ será necesario acceder a la URL proporcionada por parte del Administrador del Sistema o por el área de ventas. Regularmente tendrá la siguiente denominación:
+</p> 
 
 https://clientname.cloudloggerscada.net/
 
@@ -63,8 +65,12 @@ https://clientname.cloudloggerscada.net/
 
 # 4. Aceptar petición de ubicación
 
-<p aling="center">Previo a nuestro inicio de sesión es necesario aceptar la petición de ubicación por parte del navegador. De lo contrario el sistema negara el acceso hasta que la ubicación sea aceptada.
-Esto con la finalidad de garantizar la seguridad del manejo de la información a la que se dispone a acceder y a su vez que no existan accesos no deseados y mal uso de la información a la que tendrá acceso.</p>
+<p aling="center">
+
+Previo a nuestro inicio de sesión es necesario aceptar la petición de ubicación por parte del navegador. De lo contrario el sistema negara el acceso hasta que la ubicación sea aceptada.
+Esto con la finalidad de garantizar la seguridad del manejo de la información a la que se dispone a acceder y a su vez que no existan accesos no deseados y mal uso de la información a la que tendrá acceso.
+
+</p>
 
 <p align="center">
  
