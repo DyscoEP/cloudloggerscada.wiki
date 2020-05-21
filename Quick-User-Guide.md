@@ -20,8 +20,13 @@ Una vez que nos encontremos en la plataforma, observaremos la interfaz de inicio
 
 Por defecto el sistema nos muestra el acceso a la versión Normal de CloudLoggerSCADA™. En la parte Inferior del formulario de inicio de sesión podremos acceder a cualquiera de las otras dos Versiones del sistema.
 
+<p align="center">
+ 
+<img src="https://epmex.org/news/wp-content/uploads/2020/05/Image_1.png" title="Portada ingreso a CLS">
+<div align="center"><b><big>Pantalla de acceso a la versión Normal de CloudLoggerSCADA™.</big></b></div>
+ 
+</p>
 
-<center>![Portada ingreso a CloudLoggerSCADA](https://epmex.org/news/wp-content/uploads/2020/05/Image_1.png)</center>
 
 ***
 
@@ -29,7 +34,17 @@ Por defecto el sistema nos muestra el acceso a la versión Normal de CloudLogger
 
 Para el acceso al sistema mediante la versión Normal, Telefonos y Tabletas, o Modo HMI, únicamente debemos introducir las claves de acceso proporcionadas por el administrador y hacer clic en el botón de Log In.
 
-![](https://epmex.org/news/wp-content/uploads/2020/05/Image_2.png)   ![](https://epmex.org/news/wp-content/uploads/2020/05/Image_3.png)
+<p align="center">
+ 
+<img src="https://epmex.org/news/wp-content/uploads/2020/05/Image_2.png" title="Portada vesión móvil a CloudLoggerSCADA™">
+<div align="center"><b><big>Pantalla de acceso a la versión Cell Phone and Tablet Version y Facebook Messenger Operator de CloudLoggerSCADA™.</big></b></div>
+
+<img src="https://epmex.org/news/wp-content/uploads/2020/05/Image_3.png" title="Portada versión celular y tablet de CloudLoggerSCADA™">
+<div align="center"><b><big>Pantalla de acceso a la versión Full de CloudLoggerSCADA™.</big></b></div>
+ 
+</p>
+
+
 
 Para el caso de Facebook Messenger Operator deberá consultar la documentación correspondiente desde el portal de Soporte CloudLoggerSCADA™ desde la siguiente liga http://support.dysco-automation.com/. Cabe mencionar que dicha versión estará disponible una vez que el Usuario cuente con un Código de Atención para dicho servicio.
 
@@ -39,13 +54,24 @@ Para el caso de Facebook Messenger Operator deberá consultar la documentación 
 ## 4. Aceptar petición de ubicación
 
 Previo a nuestro inicio de sesión es necesario aceptar la petición de ubicación por parte del navegador. De lo contrario el sistema negara el acceso hasta que la ubicación sea aceptada.
-Esto con la finalidad de garantizar la seguridad del manejo de la información a la que se dispone a accesar y a su vez que no existan accesos no deseados y mal uso de la información a la que tendrá acceso.
+Esto con la finalidad de garantizar la seguridad del manejo de la información a la que se dispone a acceder y a su vez que no existan accesos no deseados y mal uso de la información a la que tendrá acceso.
 
-!()[https://epmex.org/news/wp-content/uploads/2020/05/Image_4.png]
+<p align="center">
+ 
+<img src="https://epmex.org/news/wp-content/uploads/2020/05/Image_4.png" title="Permiso ubicación a CloudLoggerSCADA™">
+<div align="center"><b><big>Permiso de conocer ubicación para mejoras de la funcionalidad de CloudLoggerSCADA™.</big></b></div>
+ 
+</p>
 
 En caso de haber rechazado o bloqueado la petición de ubicación, dado que es necesario aceptarla para acceder al sistema, podremos habilitarlo de la siguiente manera:
 
-![](https://epmex.org/news/wp-content/uploads/2020/05/Image_5.png)
+<p align="center">
+ 
+<img src="https://epmex.org/news/wp-content/uploads/2020/05/Image_5.png" title="Como aceptar ubicación">
+<div align="center"><b><big>Activación alternativa de permiso de ubicación para uso de CloudLoggerSCADA™.</big></b></div>
+ 
+</p>
+
 
 Haciendo clic sobre el Candado a un lado de la URL y posteriormente cambiando la configuración de Ubicación de “Bloqueado” a “Permitido”.
 
