@@ -4,21 +4,21 @@
 
 # 1. Ingresar URL de acceso en el navegador
 
-Para comenzar a utilizar el sistema CloudLoggerSCADA™ será necesario acceder a la URL proporcionada por parte del Administrador del Sistema o por el área de ventas. Regularmente tendrá la siguiente denominación:
+<p aling="center">Para comenzar a utilizar el sistema CloudLoggerSCADA™ será necesario acceder a la URL proporcionada por parte del Administrador del Sistema o por el área de ventas. Regularmente tendrá la siguiente denominación:</p> 
 
 https://clientname.cloudloggerscada.net/
 
-La URL es personalizada y exclusiva para cliente al cual fue proporcionada.
+<p aling="center">La URL es personalizada y exclusiva para cliente al cual fue proporcionada.</p>
 
-El navegador óptimo para la visualización adecuada del sistema es Google Chrome.
+<p aling="center">El navegador óptimo para la visualización adecuada del sistema es Google Chrome.</p>
 
 ***
 
 # 2. Seleccionar tipo de sistema
 
-Una vez que nos encontremos en la plataforma, observaremos la interfaz de inicio de sesión. Dentro de esta interfaz nosotros tenemos la posibilidad de ingresar mediante cuatro Versiones diferentes del sistema. La versión Original o Completa del sistema, la versión HMI (Para Smart TVs), la Versión Teléfonos y Tabletas, y la versión Facebook Messenger Operator. 
+<p aling="center">Una vez que nos encontremos en la plataforma, observaremos la interfaz de inicio de sesión. Dentro de esta interfaz nosotros tenemos la posibilidad de ingresar mediante cuatro Versiones diferentes del sistema. La versión Original o Completa del sistema, la versión HMI (Para Smart TVs), la Versión Teléfonos y Tabletas, y la versión Facebook Messenger Operator.</p> 
 
-Por defecto el sistema nos muestra el acceso a la versión Normal de CloudLoggerSCADA™. En la parte Inferior del formulario de inicio de sesión podremos acceder a cualquiera de las otras dos Versiones del sistema.
+<p aling="center">Por defecto el sistema nos muestra el acceso a la versión Normal de CloudLoggerSCADA™. En la parte Inferior del formulario de inicio de sesión podremos acceder a cualquiera de las otras dos Versiones del sistema.</p>
 
 
 <p align="center">
@@ -35,7 +35,7 @@ Por defecto el sistema nos muestra el acceso a la versión Normal de CloudLogger
 
 # 3. Acceder al sistema usando el método correspondiente
 
-Para el acceso al sistema mediante la versión Normal, Telefonos y Tabletas, o Modo HMI, únicamente debemos introducir las claves de acceso proporcionadas por el administrador y hacer clic en el botón de Log In.
+<p aling="center">Para el acceso al sistema mediante la versión Normal, Telefonos y Tabletas, o Modo HMI, únicamente debemos introducir las claves de acceso proporcionadas por el administrador y hacer clic en el botón de Log In.</p>
 
 
 <p align="center">
@@ -56,15 +56,15 @@ Para el acceso al sistema mediante la versión Normal, Telefonos y Tabletas, o M
 
 ***
 
-Para el caso de Facebook Messenger Operator deberá consultar la documentación correspondiente desde el portal de Soporte CloudLoggerSCADA™ desde la siguiente liga http://support.dysco-automation.com/. Cabe mencionar que dicha versión estará disponible una vez que el Usuario cuente con un Código de Atención para dicho servicio.
+<p aling="center">Para el caso de Facebook Messenger Operator deberá consultar la documentación correspondiente desde el portal de Soporte CloudLoggerSCADA™ desde la siguiente liga http://support.dysco-automation.com/. Cabe mencionar que dicha versión estará disponible una vez que el Usuario cuente con un Código de Atención para dicho servicio.</p>
 
 
 ***
 
 # 4. Aceptar petición de ubicación
 
-Previo a nuestro inicio de sesión es necesario aceptar la petición de ubicación por parte del navegador. De lo contrario el sistema negara el acceso hasta que la ubicación sea aceptada.
-Esto con la finalidad de garantizar la seguridad del manejo de la información a la que se dispone a acceder y a su vez que no existan accesos no deseados y mal uso de la información a la que tendrá acceso.
+<p aling="center">Previo a nuestro inicio de sesión es necesario aceptar la petición de ubicación por parte del navegador. De lo contrario el sistema negara el acceso hasta que la ubicación sea aceptada.
+Esto con la finalidad de garantizar la seguridad del manejo de la información a la que se dispone a acceder y a su vez que no existan accesos no deseados y mal uso de la información a la que tendrá acceso.</p>
 
 <p align="center">
  
@@ -75,7 +75,7 @@ Esto con la finalidad de garantizar la seguridad del manejo de la información a
 
 ***
 
-En caso de haber rechazado o bloqueado la petición de ubicación, dado que es necesario aceptarla para acceder al sistema, podremos habilitarlo de la siguiente manera:
+<p aling="center">En caso de haber rechazado o bloqueado la petición de ubicación, dado que es necesario aceptarla para acceder al sistema, podremos habilitarlo de la siguiente manera:</p>
 
 <p align="center">
  
@@ -86,25 +86,25 @@ En caso de haber rechazado o bloqueado la petición de ubicación, dado que es n
 
 ***
 
-Haciendo clic sobre el Candado a un lado de la URL y posteriormente cambiando la configuración de Ubicación de “Bloqueado” a “Permitido”.
+<p aling="center">Haciendo clic sobre el Candado a un lado de la URL y posteriormente cambiando la configuración de Ubicación de “Bloqueado” a “Permitido”.</p>
 
 
 ***
 
 # 5. Uso de CloudLoggerSCADA™
 
-Ya que tengamos los pasos anteriores podremos hacer uso del sistema de conforme a los conocimientos adquiridos en la guía de usuario o en capacitaciones proporcionadas por el equipo de Desarrollo y Soporte CloudLoggerSCADA™. 
+<p aling="center">Ya que tengamos los pasos anteriores podremos hacer uso del sistema de conforme a los conocimientos adquiridos en la guía de usuario o en capacitaciones proporcionadas por el equipo de Desarrollo y Soporte CloudLoggerSCADA™.</p>
 
-Para más información acerca del sistema CloudLoggerSCADA™ puede consultarla desde el sitio http://cloudloggerscada.dyscoep.com/.
+<p aling="center">Para más información acerca del sistema CloudLoggerSCADA™ puede consultarla desde el sitio http://cloudloggerscada.dyscoep.com/.</p>
 
-En caso de surgir dudas adicionales, contacte con el equipo de soporte CloudLoggerSCADA™.
+<p aling="center">En caso de surgir dudas adicionales, contacte con el equipo de soporte CloudLoggerSCADA™.</p>
 
 
 ***
 
 # 6. Certificado de Seguridad SSL
 
-Nuestro sistema cuenta con un certificado de seguridad SSL con acceso mediante el protocolo HTTPS. Esto permite al usuario una navegación y uso de información de forma segura ya que esta se mantiene siempre cifrada a un nivel de 2048 bits el cual con la tecnología actual es prácticamente imposible descifrar la información que se maneje entre Cliente-Servidor.
+<p aling="center">Nuestro sistema cuenta con un certificado de seguridad SSL con acceso mediante el protocolo HTTPS. Esto permite al usuario una navegación y uso de información de forma segura ya que esta se mantiene siempre cifrada a un nivel de 2048 bits el cual con la tecnología actual es prácticamente imposible descifrar la información que se maneje entre Cliente-Servidor.</p>
 
 
 ***
@@ -112,7 +112,7 @@ Nuestro sistema cuenta con un certificado de seguridad SSL con acceso mediante e
 
 # 7. Súper cuenta de acceso "root"
 
-La Super Cuenta de acceso “root” es aquella utilizada únicamente por Dysco EP, y el administrador del Usuario Final. Esta tiene acceso a todas las funciones del sistema CloudLoggerSCADA™. El acceso a esta cuenta será proporcionado una vez activo el sistema.
+<p aling="center">La Super Cuenta de acceso “root” es aquella utilizada únicamente por Dysco EP, y el administrador del Usuario Final. Esta tiene acceso a todas las funciones del sistema CloudLoggerSCADA™. El acceso a esta cuenta será proporcionado una vez activo el sistema.</p>
 
 
 
