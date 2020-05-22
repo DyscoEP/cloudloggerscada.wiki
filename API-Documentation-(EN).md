@@ -18,7 +18,7 @@ This document is intended for website developers and mobile applications who wis
 ### Indication Requests
 A **CloudLoggerSCADA™** REST API request must follow the following:
 
->'https://hostname/api/output/module/function/device_number_tagname/aditional?parameters'
+>`https://hostname/api/output/module/function/device_number_tagname/aditional?parameters`
 
 Where "hostname" is the IP address where the CloudLoggerSCADA system resides™ and "output" is the format of the response, which can be any of the following values:
 
@@ -30,11 +30,11 @@ Where "hostname" is the IP address where the CloudLoggerSCADA system resides™ 
 
 On some specific systems the CloudLoggerSCADA system URL™ may vary and may not be found directly in the root directory of the "hostname", in these cases, the URL has the following form: 
 
->'https://hostname/folder_name/api/output/module/function/device_number_tagname/aditional?parameters'
+>`https://hostname/folder_name/api/output/module/function/device_number_tagname/aditional?parameters`
 
 For these cases, it is taken as "hostname", the full path to log in to the system, which would be:
 
->'https://hostname/folder_name/'
+>`https://hostname/folder_name/`
 
 We recommend using HTTPS in applications that include request for production data, reports, and/or locations. By default the format and operation of CloudLoggerSCADA™ in HTTP protocol, however, at the request of the client and/or user can be made an update to migrate to HTTPS (with additional cost if the data volume is less than 1,000,000 KB billed monthly). The CloudLoggerSCADA™ REST API with HTTPS protocol request is as follows:
 
