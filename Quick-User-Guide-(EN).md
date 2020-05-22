@@ -2,40 +2,42 @@
 
 ***
 
-# 1. Ingresar URL de acceso en el navegador
+# 1. Enter access URK in the browser
 
-Para comenzar a utilizar el sistema CloudLoggerSCADA™ será necesario acceder a la URL proporcionada por parte del Administrador del Sistema o por el área de ventas. Regularmente tendrá la siguiente denominación:
+To start using the CloudLoggerSCADA™ system you will need to access the URL provided by the System Administrator or the sales area. It will regularly have the following name:
 
 https://clientname.cloudloggerscada.net/
 
-La URL es personalizada y exclusiva para cliente al cual fue proporcionada.
+The URL is customized and unique to the client to which it was provided.
 
-El navegador óptimo para la visualización adecuada del sistema es Google Chrome.
+The optimal browser for proper system display is Google Chrome.
 
 
-# 2. Seleccionar tipo de sistema
 
-Una vez que nos encontremos en la plataforma, observaremos la interfaz de inicio de sesión. Dentro de esta interfaz nosotros tenemos la posibilidad de ingresar mediante cuatro Versiones diferentes del sistema. La versión Original o Completa del sistema, la versión HMI (Para Smart TVs), la Versión Teléfonos y Tabletas, y la versión Facebook Messenger Operator.
+# 2. Select system type
 
-Por defecto el sistema nos muestra el acceso a la versión Normal de CloudLoggerSCADA™. En la parte Inferior del formulario de inicio de sesión podremos acceder a cualquiera de las otras dos Versiones del sistema.
+Once we are on the platform, we will observe the login interface. Within this interface we have the possibility to enter through four different versions of the system. The Original or Complete version of the system, the HMI (For Smart TVs) version, the Phones and Tablets version, and the Facebook Messenger Operator version. 
+
+By default, the system shows us access to the Normal version of CloudLoggerSCADA™. At the bottom of the login form you can access either of the other two System Versions.
+
 
 <p align="center">
  
 <img src="https://epmex.org/news/wp-content/uploads/2020/05/Image_1.png" title="Portada ingreso a CLS">
-<div align="center"><b><big>Pantalla de acceso a la versión Normal de CloudLoggerSCADA™.</big></b></div>
+<div align="center"><b><big>Access screen to the Normal version of CloudLoggerSCADA™.</big></b></div>
  
 </p>
 
 ***
 
-# 3. Acceder al sistema usando el método correspondiente
+# 3. Access the system using the corresponding method
 
-Para el acceso al sistema mediante la versión Normal, Teléfonos y Tabletas, o Modo HMI, únicamente debemos introducir las claves de acceso proporcionadas por el administrador y hacer clic en el botón de Log In.
+To access the system using the Normal, Phones and Tablets, or HMI Mode version, we only need to enter the access keys provided by the administrator and click the Log In button.
 
 <p align="center">
  
-<img src="https://epmex.org/news/wp-content/uploads/2020/05/Image_2.png" title="Portada vesión móvil a CloudLoggerSCADA™">
-<div align="center"><b><big>Pantalla de acceso a la versión Cell Phone and Tablet Version y Facebook Messenger Operator de CloudLoggerSCADA™.</big></b></div>
+<img src="https://epmex.org/news/wp-content/uploads/2020/05/Image_2.png" title="Mobile vesion cover to CloudLoggerSCADA™">
+<div align="center"><b><big>Screen access to cell Phone and Tablet Version and Facebook Messenger Operator of CloudLoggerSCADA™.</big></b></div>
  
 </p>
 
@@ -43,61 +45,63 @@ Para el acceso al sistema mediante la versión Normal, Teléfonos y Tabletas, o 
 
 <p align="center">
 
-<img src="https://epmex.org/news/wp-content/uploads/2020/05/Image_3.png" title="Portada versión celular y tablet de CloudLoggerSCADA™">
-<div align="center"><b><big>Pantalla de acceso a la versión Full de CloudLoggerSCADA™.</big></b></div>
+<img src="https://epmex.org/news/wp-content/uploads/2020/05/Image_3.png" title="Mobile and Tablet vesion cover to CloudLoggerSCADA™">
+<div align="center"><b><big>Full version access screen of CloudLoggerSCADA™.</big></b></div>
  
 </p>
 
 ***
 
-Para el caso de Facebook Messenger Operator deberá consultar la documentación correspondiente desde el portal de Soporte CloudLoggerSCADA™ desde la siguiente liga http://support.dysco-automation.com/. Cabe mencionar que dicha versión estará disponible una vez que el Usuario cuente con un Código de Atención para dicho servicio.
+For The Facebook messenger operator you should consult the corresponding documentation from the CloudLoggerSCADA Support portal™ from the following http://support.dysco-automation.com/. It should be mentioned that this version will be available once the User has a Service Code for such service.
 
 
-# 4. Aceptar petición de ubicación
+# 4. Accept location request
 
-Previo a nuestro inicio de sesión es necesario aceptar la petición de ubicación por parte del navegador. De lo contrario el sistema negara el acceso hasta que la ubicación sea aceptada.
-Esto con la finalidad de garantizar la seguridad del manejo de la información a la que se dispone a acceder y a su vez que no existan accesos no deseados y mal uso de la información a la que tendrá acceso.
+Prior to our login it is necessary to accept the location request by the browser. Otherwise the system will deny access until the location is accepted.
+
+This in  order to ensure the security of the handling of the information to which it is available to access and in turn that there are no unwanted access and misuse of the information to which you will have access..
+
 
 <p align="center">
  
-<img src="https://epmex.org/news/wp-content/uploads/2020/05/Image_4.png" title="Permiso ubicación a CloudLoggerSCADA™">
-<div align="center"><b><big>Permiso de conocer ubicación para mejoras de la funcionalidad de CloudLoggerSCADA™.</big></b></div>
+<img src="https://epmex.org/news/wp-content/uploads/2020/05/Image_4.png" title="Location permission to CloudLoggerSCADA™">
+<div align="center"><b><big>Permission to know location for CloudLoggerSCADA™ functionality improvements.</big></b></div>
  
 </p>
 
 ***
 
-<p aling="center">En caso de haber rechazado o bloqueado la petición de ubicación, dado que es necesario aceptarla para acceder al sistema, podremos habilitarlo de la siguiente manera:</p>
+If you have rejected or blocked the location request, since it is necessary to accept it to access the system, we can enable it as follows:
 
 <p align="center">
  
-<img src="https://epmex.org/news/wp-content/uploads/2020/05/Image_5.png" title="Como aceptar ubicación">
-<div align="center"><b><big>Activación alternativa de permiso de ubicación para uso de CloudLoggerSCADA™.</big></b></div>
+<img src="https://epmex.org/news/wp-content/uploads/2020/05/Image_5.png" title="How to accept location">
+<div align="center"><b><big>Alternative location permission activation for CloudLoggerSCADA™ use.</big></b></div>
  
 </p>
 
 ***
 
-Haciendo clic sobre el Candado a un lado de la URL y posteriormente cambiando la configuración de Ubicación de “Bloqueado” a “Permitido”.
+Clicking on the Lock next to the URL and then changing the Location setting from "Blocked" to "Allowed".
 
 
-# 5. Uso de CloudLoggerSCADA™
+# 5. Using CloudLoggerSCADA™
 
-Ya que tengamos los pasos anteriores podremos hacer uso del sistema de conforme a los conocimientos adquiridos en la guía de usuario o en capacitaciones proporcionadas por el equipo de Desarrollo y Soporte CloudLoggerSCADA™.
+Since we have the above steps, we will be able to make use of the system according to the knowledge acquired in the user guide or in trainings provided by the CloudLoggerSCADA™ Development and Support team.
 
-Para más información acerca del sistema CloudLoggerSCADA™ puede consultarla desde el sitio http://cloudloggerscada.dyscoep.com/.
+For more information about the CloudLoggerSCADA system™ you can consult it from the http://cloudloggerscada.dyscoep.com/.
 
-En caso de surgir dudas adicionales, contacte con el equipo de soporte CloudLoggerSCADA™.
-
-
-# 6. Certificado de Seguridad SSL
-
-Nuestro sistema cuenta con un certificado de seguridad SSL con acceso mediante el protocolo HTTPS. Esto permite al usuario una navegación y uso de información de forma segura ya que esta se mantiene siempre cifrada a un nivel de 2048 bits el cual con la tecnología actual es prácticamente imposible descifrar la información que se maneje entre Cliente-Servidor.
+If additional questions arise, please contact CloudLoggerSCADA™ support team.
 
 
-# 7. Súper cuenta de acceso "root"
+# 6. SSL security certificate
 
-La Super Cuenta de acceso “root” es aquella utilizada únicamente por Dysco EP, y el administrador del Usuario Final. Esta tiene acceso a todas las funciones del sistema CloudLoggerSCADA™. El acceso a esta cuenta será proporcionado una vez activo el sistema.
+Our system has an SSL security certificate with access via HTTPS protocol. This allows the user to browse and use information securely as it is always encrypted at a 2048-bit level which with current technology is virtually impossible to decrypt the information that is handled between Client-Server.
+
+
+# 7. Súper access account "root"
+
+The Root Super Access Account is the one used only by Dysco EP, and the End User Administrator. It has access to all CloudLoggerSCADA™ system features. Access to this account will be provided once the system is active.
 
 
 ***
