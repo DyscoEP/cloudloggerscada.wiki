@@ -11,7 +11,7 @@ The operations available for REST API utilization are:
 
 * GET (Read and Consult)
 
-## Público 
+## Public 
 
 This document is intended for website developers and mobile applications who wish to incorporate data acquired and recorded in real time by the SCADA CloudLogger software platform into their applications, websites, ERP systems or the like.
 
