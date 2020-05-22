@@ -23,7 +23,7 @@ By default, the system shows us access to the Normal version of CloudLoggerSCADA
 
 <p align="center">
  
-<img src="https://epmex.org/news/wp-content/uploads/2020/05/Image_1.png" title="Portada ingreso a CLS">
+<img src="https://epmex.org/news/wp-content/uploads/2020/05/Image_1.png" title="Cover entry to CLS">
 <div align="center"><b><big>Access screen to the Normal version of CloudLoggerSCADA™.</big></b></div>
  
 </p>
@@ -99,7 +99,7 @@ If additional questions arise, please contact CloudLoggerSCADA™ support team.
 Our system has an SSL security certificate with access via HTTPS protocol. This allows the user to browse and use information securely as it is always encrypted at a 2048-bit level which with current technology is virtually impossible to decrypt the information that is handled between Client-Server.
 
 
-# 7. Súper access account "root"
+# 7. Super access account "root"
 
 The Root Super Access Account is the one used only by Dysco EP, and the End User Administrator. It has access to all CloudLoggerSCADA™ system features. Access to this account will be provided once the system is active.
 
