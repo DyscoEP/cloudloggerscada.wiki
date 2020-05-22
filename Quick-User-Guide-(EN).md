@@ -65,7 +65,7 @@ This in  order to ensure the security of the handling of the information to whic
 <p align="center">
  
 <img src="https://epmex.org/news/wp-content/uploads/2020/05/Image_4.png" title="Location permission to CloudLoggerSCADA™">
-<div align="center"><b><big>Permission to know location for CloudLoggerSCADA™ functionality improvements.</big></b></div>
+<div align="center"><b><big>Permission to know location for improvements to CloudLoggerSCADA™ functionality .</big></b></div>
  
 </p>
 
