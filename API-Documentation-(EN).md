@@ -18,7 +18,7 @@ This document is intended for website developers and mobile applications who wis
 ### Indication Requests
 A **CloudLoggerSCADA™** REST API request must follow the following:
 
->`https://hostname/api/output/module/function/device_number_tagname/aditional?parameters`
+>'https://hostname/api/output/module/function/device_number_tagname/aditional?parameters'
 
 Where "hostname" is the IP address where the CloudLoggerSCADA system resides™ and "output" is the format of the response, which can be any of the following values:
 
@@ -46,7 +46,7 @@ CloudLoggerSCADA™ REST API URLs are restricted to approximately 2,000 characte
 
 ***
 
-##Application Parameters
+## Application Parameters
 
 Some parameters are required and others are optional. As is the norm in URLs, all parameters are separated with the character of Commercial Y (&) in cases where you apply. The following is a list of the parameters and their possible values.
 
@@ -109,6 +109,16 @@ An example of a request to the Hello World REST API would be:
 
 Where the REST API would issue the following response: 
 
->'"CLOUDLOGGERSCADA™ INSTALLED":"version":"1.0 alpha"''
+>'CLOUDLOGGERSCADA™ INSTALLED":"version":"1.0 alpha'
 
-The Hello World of the CloudLoggerSCADA REST API™ basically returns to the user the state of the system and the version that is running. The current CloudLoggerSCADA™ REST API version is: "1.0 alpha".
+The Hello World of the CloudLoggerSCADA™ REST API basically returns to the user the state of the system and the version that is running. The current CloudLoggerSCADA™ REST API version is: "1.0 alpha".
+
+### Function "tag_list"
+The "tag_list" function should be used as a starting point to start some integration and/or interface to the CloudLoggerSCADA system™ via the REST API. The first thing the user should know is the universe of "tags" or "tagsname" that the CloudLoggerSCADA™ system has. This application is made up of the following: 
+>'https://hostname/api/output/tagsmanager/tag_list'
+
+An example of using the "tag_list" function is as follows: 
+
+>'https://hostname/api/json/tagsmanager/tag_list'
+
+Where the REST API would issue the following response:
