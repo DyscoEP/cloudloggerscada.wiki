@@ -27,3 +27,13 @@ We currently have 2 kinds of attacks to which CloudLoggerSCADA may be exposed an
 
 ## CONTEXT IN MEXICO AND THE NATIONAL OIL INDUSTRY.
 In global terms there have always been attacks by hackers, it is not a novelty, however, recently in Mexico, there have been attacks on Pemex pillar of the national oil industry and even the Secretary of the Treasury, this reveals that any system is exposed. Given this landscape and in an effort to provide our customers and end customers with the highest % of security in their information, we implement increased security on our CloudLoggerSCADA platform, our goal is for our customers and users to be assured and to trust that they have all the mechanisms to minimize the risk of an attack and breach of their information.
+
+
+
+
+***
+
+
+
+#### The CloudLoggerSCADA™ and Dysco are trademarks and service marks of Dynamic Software-Based Controls.
+All other marks are the property of their respective owners. © 2020 **Dynamic Software-Based Controls**, All rights reserved.
