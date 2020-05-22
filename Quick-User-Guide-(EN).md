@@ -2,7 +2,7 @@
 
 ***
 
-# 1. Enter access URK in the browser
+# 1. Enter access URL in the browser
 
 To start using the CloudLoggerSCADA™ system you will need to access the URL provided by the System Administrator or the sales area. It will regularly have the following name:
 
