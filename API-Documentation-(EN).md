@@ -73,9 +73,11 @@ Requests for the "tagsmanager" module must have the following structure:
 
 where:
 output: Determines the output format in which the CloudLoggerSCADA™ REST API will emit values that can be:
-   *Json
-   *Array
-   *Html
+   * Json
+
+   * Array
+
+   * Html
 
 
 ### Functions Available in Module "tagsmanager"
@@ -152,5 +154,106 @@ Where the REST API would issue the following response:
 
 This response contains the total number of system "tags" or "tagsnames" for each "device" or "computer".
 
+
+### Function "data"
+This function is used to get the values of all properties that have a specific "tag" or "tagname" configured, this includes:
+
+   * **tagname:** Tag Assigned in the System
+   * **tagvalue:** Value you currently have registered
+   * **description:** Contains the description of the Tagname
+   * **tableindex:** The numeric index in which the "tagname" is registered
+   * **url:** The unique path of "Tag"
+   * **tagtimestamp:** The date and time the last value was recorded (TagValue)
+   * **unit:** The unit in which a certain Tag is registered
+   * **hihi:** The value set for the HIHI alarm limit
+   * **hi:** The value set for the HI alarm limit
+   * **Lolo:** The value configured for the LOLO alarm limit
+   * **What:** The value configured for the LO alarm limit
+   * **roc:** The value configured for the ROC alarm limit
+   * **hi_s:** The alarm status for the HI alarm limit (Active-1, Non-Active-0)
+   * **hihi_s:** The alarm status for the HIHI alarm limit (Active-1, Non-Active-0)
+   * **lo_s:** The alarm status for the LO alarm limit (Active-1, Non-Active-0)
+   * **lolo_s:** The alarm status for the LOLO alarm limit (Active-1, Non-Active-0)
+   * **roc_s:** The alarm status for the ROC alarm limit (Active-1, Non-Active-0)
+   * **status:** The current status of the "tag"
+   * **target:** The target unit value of the tag.
+   * **device:** The number of "device" to which the "tag" is associated
+
+All this information is used for the operation of system services by each and every "tags" that exist in the CloudLoggerSCADA™ system and is available in the REST API, this parameter allows the use of "," as a separator between "devices_number_tagname" in such a way that the user in the same request can obtain the data or values of the amount of "devices_number_tagname" that it requires.  The REST API would be made up as follows:
+
+>`https://hostname/api/output/tagsmanager/data/device_number_tagname,device_number_tagname`
+
+An example of using the "data" function is as follows:
+
+>`https://hostname/api/json/tagsmanager/data/device_3_PT_102,device_3_PT_103`
+
+Where the REST API would issue the following response:
+
+>`["tagname":"PT_102","tagvalue":"51.43","description":"TR Pressure","TableIndex":4568,"URL":"DATA. Device_3.PT_102","tagtimestamp":"2017-03-27 11:48:49","unit":"Kg/cm2","hihi":0,"hi":0,"lolo":0,""lo":0,"roc":0,"hi_s":0,"hihi_s":0,"lo_s":0,"lolo_s":0,"roc_s":0,"status":"Normal","device":"3"-]`
+
+This response contains the information and values recorded by each and every one of the "tag" properties configured by the user in the request.
+
+### Function "average"
+The "average" function requires the most system resources, derived from acquiring all the data from a given "device_number_tagname" in a given time period, sectioning it at 1-hour intervals, getting the average at each 1-hour interval, and returning the results to the user.
+
+The common use of the "average" function for some additional system and/or interface is to generate various reports.
+
+The parameters that the user must configure to make use of the "average" function are as follows:
+
+   * **device_number_tagname:** indicates the number of the system "device" or "device" as well as the name of the "tagname" or "tag" from which the request intends to acquire the data, both values are concatenated with the following form: "device_number_tagname" obtaining what would be the unique path of the "tagname" or "tag", this parameter allows the use of "," as a separator between "devices_number_tagname" in such a way that the user in the same request can get the data or values of the amount of "devices_number_tagname" that it requires.
+   * **date_time:** indicates the start tempo of which the value will be taken for the request, it must come in the following format: Y-m-d_H:M:S (2001-12-13_00:00:00)
+
+An example of a successful request for the "tagsmanager" module using the "average" function is as follows:
+
+>`https://hostname/api/json/tagsmanager/average/device_94_via_01,device_90_via_01,device_93_via_01,device_3_via_01/2016-12-13_00:00:00`
+
+Where the CloudLoggerSCADA™ REST API would return the following response to the user:
+
+>`"2016-12-13 00:00:00":"device_94_via_01":"1562.08","device_90_via_01":"1506.50","device_93_via_01":""1380.35","device_3_via_01":"1607.68"-,"2016-12-13 01:00:00":"device_94_via_01":"1563."1563."1563."1563."1563."1563."1563."1563.".1563."1563.11","device_90_via_01":"1504.73","device_93_via_01":"1363.29","device_3_via_01":"1609.18","2016-12-13 02:00:00":"device_94_via_01":"1560.57","device_90_via_01":"1504.88","device_93_via_01":"1362.07" ,"device_3_via_01":"1606.93","2016-12-13 03:00:00":"device_94_via_01":"1563.69","device_90_via_01"". :"1503.29","device_93_via_01":"1358.10","device_3_via_01":"1605.38"-,"2016-12-13 04:00:"2016-12-13 04:00::1605.38"-,"2016-12-13 04:00::00":"device_94_via_01":"1568.17","device_90_via_01":"1502.57","device_93_via_01":"1351.66","device_3_via_01":"160 6.24","2016-12-13 05:00:00":"device_94_via_01":"1567.25","device_90_via_01":"1501.93" ,"device_93_via_01":"1349.38","device_3_via_01":"1604.14","2016-12-13 06:00:00":"device_94_via_01":2016-12-13 06:00:00":"device_94_via_01":2016-12-13 06:00:00":"device_94_via_01":"device_94_via_01":2016-12-13 06:00:00":"device_94_via_01"::"1570.69","device_90_via_01":"1502.29","device_93_via_01":"1347.68","device_3_via_01":"1604.34","20"20 16-12-13 07:00:00":"device_94_via_01":"1572.04","device_90_via_01":"1502.42","device_93_via_01":"1358 72","device_3_via_01":"1605.76","2016-12-13 08:00:00":"device_94_via_01":"1563.00" ,"device_90_via_01":"1500.93","device_93_via_01":"1371.86","device_3_via_01":"1603.97","2016-12-13 13 13 13 13 13 13 13 13 13 13 13 13 09:00:00":"device_94_via_01":"1563.97","device_90_via_01":"1501.11","device_93_via_01":"1369.66","device_3_via_01 ":"1602.52","2016-12-13 10:00:00":"device_94_via_01":"1568.07","device_90_via_01":"85 8.07","device_93_via_01":"1375.24","device_3_via_01":"1604.24"-,"2016-12-13 11:00:00" :"device_94_via_01":"1566.54","device_90_via_01":"0.00","device_93_via_01":"1387.03","device_3_via_01":"16 06.07","2016-12-13 12:00:00":"device_94_via_01":"1565.55","device_90_via_01":"TM"device_94_via_01":"1565.55","device_90_via_01":"A"a 0.00","device_93_via_01":"1393.83","device_3_via_01":"1606.10","2016-12-13 13:00:00":"device_94_via_01":"1564.86","device_90_via_01":"0.00","device_93_via_01":"1397.62","device_3_via_01" :"1607.52","2016-12-13 14:00:00":"device_94_via_01":"1565.24","device_90_via_01":"0.0.0":"device_94_via_01":"1565.24","device_90_via_01":"0.0.0.0 "device_93_via_01":"1398.61","device_3_via_01":"1608.31","2016-12-13 15:00:00":""2016-12-13 15:00:00":"""device_94_via_01":"1565.43","device_90_via_01":"0.00","device_93_via_01":"1395.36","device_3_via_01":"1609.41"-"2016-12-13 16:00:00":"device_94_via_01":"1566.38","device_90_via_01":"0.00","device_93_via_01" :"1392.79","device_3_via_01":"1609.62"-,"2016-12-13 17:00:00":"device_94_via_01":"1570 43","device_90_via_01":"0.00","device_93_via_01":"1399.00","device_3_via_01":"1610.90","2016-12 13 18:00:00":"device_94_via_01":"1573.96","device_90_via_01":"0.00","device_93_via_01":"1397.41","device_90_via_01":"0.00","device_93_via_01":"1397.41","device_90_via_01":"0.00","device_93_via_01":"1397.41","device_90_via_01":"0.00","device_93_via_01":"1397.41","device_90_via_01":"0.00","device_93_via_01":"1397.41","device_3_via_01 device_90_via_01":"0.00"":"1612.38","2016-12-13 19:00:00":"device_94_via_01":"1572.22","device_90_via_01" :"0.00","device_93_via_01":"1397.63","device_3_via_01":"1610.97"-,"2016-12-13 20:00:000 ":"device_94_via_01":"1571.00","device_90_via_01":"765.72","device_93_via_01":"1425.82","device_3_via_01":"1610 83","2016-12-13 21:00:00":"device_94_via_01":"1570.25","device_90_via_01":"1501.68",""device_94_via_01":"1570.25","device_90_via_01":"1501.68","""device_90_via_01 device_93_via_01":"1411.04","device_3_via_01":"1607.93","2016-12-13 22:00:00":"device_94_via_01" :"1570.00","device_90_via_01":"1504.71","device_93_via_01":"1386.79","device_3_via_01":"1609.76","2016-12-13 23:"1609.76","2016-12-13 23::1609.76","2016-12-13 23:"1609.76","2016-12-13 23::"1609.76","2016-12-13 23::1609.76:"2016-12-13 23:1609.76:"2016-12-12-13 00:00":"device_94_via_01":"1567.32","device_90_via_01":"1501.64","device_93_via_01":"1401.79","device_3_via_01":"1607.10"-`
+
+By default the CloudLoggerSCADA REST API™ displays 24 samples counting from the time set in the request to the current time, i.e. 24 hours.
+
+Using the optional parameters, the user can also condition the amount of data or values delivered by the "average" function in the CloudLoggerSCADA REST API™, the optional parameters are as follows:
+
+   * **size–** Using this parameter the user instructs the CloudLoggerSCADA REST API™ the number of samples it will return in the response, this optional parameter is used as follows:
+
+>`https://hostname/api/output/tagsmanager/average/device_number_tagname,device_number_tagname/date_time/size`
+
+The values that the user can use are numeric only, this being an example of how to configure a request to the CloudLoggerSCADA™ REST API using the optional "size" parameter:
+
+>`https://hostname/api/json/tagsmanager/average/device_94_via_01,device_90_via_01,device_93_via_01,device_3_via_01/2016-09-10_00:00:00/5`
+
+Where the CloudLoggerSCADA REST API™ would return the following response to the user:
+
+>`"2016-09-10 00:00:00":"device_94_via_01":"1446.00","device_90_via_01":"1389.93","device_93_via_01":"129 8.20","2016-09-10 01:00:00":"device_94_via_01":"1454.34","device_90_via_01":"1390.68","device_93_via_01 ":"1277.93","2016-09-10 02:00:00":"device_94_via_01":"1463.14","device_90_via_01":"1389.00":"device_94_via_01":"1463.14","device_90_via_01":"1389.064","device_93_via_01":"1264.79","2016-09-10 03:00:00":"device_94_via_01":"1462.55","device_90_via_01" :"1391.00","device_93_via_01":"1264.76","2016-09-10 04:00:00":"device_94_via_01":"1467.52","device_90_via_01":"1389.68","device_93_via_01":"1277.79"-`
+
+In this response, the CloudLoggerSCADA™ REST API only yields 5 samples from each "device_number_tagname", taking as the starting point the date and time set in the "date_time" parameter.
+
+
+The "average" function has wildcard parameters and are as follows:
+
+   * **now:** Using this parameter 24 samples are obtained based on the current time of the time the user makes the request to the past. The structure of the URL using the "now" parameter is as follows:
+
+>`https://hostname/api/output/tagsmanager/average/device_number_tagname,device_number_tagname/now`
+
+   * **yesterday:** Using this parameter 24 samples are obtained taking as a reference that the time of the same would be the day before the request is made. The structure of the URL using the "yesterday" parameter is as follows:
+
+>`https://hostname/api/output/tagsmanager/average/device_number_tagname,device_number_tagname/yesterday`
+
+An example of a request using the wildcard parameter "now" is as follows:
+
+>`https://hostname/api/json/tagsmanager/average/device_94_via_01,device_90_via_01,device_93_via_01,device_3_via_01/now`
+
+Where the CloudLoggerSCADA™ REST API would return the following response to the user:
+
+>`"2017-03-24 14:01:59":"device_94_via_01":"1504.20","device_90_via_01":"1291.77","device_93_via_01","device_93_via_01"":"1482.41","device_3_via_01":"1749.55"-,"2017-03-24 15:01:59":"device_94_via_01":"1504.83","device_90_via_01":"0.00","device_93_via_01":"1447.66","device_3_via_01":"1749.07","2017-03","device_3_via_01":"1749.07","2017-03-24 16:01:59":"device_94_via_01":"1508.75","device_90_via_01":"0.00","device_93_via_01":"1446.07" ,"device_3_via_01":"1749.75"-,"2017-03-24 17:01:59":"device_94_via_01":"1513.38","device_90_via_01"" :"0.00","device_93_via_01":"1434.83","device_3_via_01":"1749.69","2017-03-24 18:01::2017-03-24 18:01::2017-03-24 18:01::2017-03-24 18:01::2017-03-24 18:01::2017-03-24 18:01::2017-03-24 18:01::2017-03-59":"device_94_via_01":"1519.79","device_90_via_01":"0.00","device_93_via_01":"1431.25","device_3_via_01":"17500 14","2017-03-24 19:01:59":"device_94_via_01":"1511.70","device_90_via_01":"0.00" ,"device_93_via_01":"1407.29","device_3_via_01":"1748.86","2017-03-24 20:01:59":"device_94_via_01"", "device_94_via_01"."2017-03-24 20:01:59":"device_94_via_01".":"1511.80","device_90_via_01":"458.38","device_93_via_01":"1451.41","device_3_via_01":"1748.14","2 017-03-24 21:01:59":"device_94_via_01":"1512.97","device_90_via_01":"535.69","device_93_via_01":"1452 45","device_3_via_01":"1747.31","2017-03-24 22:01:59":"device_94_via_01":"1507.24" ,"device_90_via_01":"1488.17","device_93_via_01":"1514.21","device_3_via_01":"1744.76","2017-03-24 243:01:59":"device_94_via_01":"1507.45","device_90_via_01":"1493.62","device_93_via_01":"1533.83","device_3_via_01 ":"1745.86","2017-03-25 00:01:59":"device_94_via_01":"1505.00","device_90_via_01":"14 93.32","device_93_via_01":"1539.54","device_3_via_01":"1745.48","2017-03-25 01:01:59" :"device_94_via_01":"1504.39","device_90_via_01":"1491.62","device_93_via_01":"1548.28","device_3_via_01":"1744.79","2017-03-25 02:01:59":"device_94_via_01":"1500.17","device_90_via_01":"14 89.28","device_93_via_01":"1552.43","device_3_via_01":"1743.90","2017-03-25 03:01:"1743.90","2017-03-25 03:01:"2017-03-25 03:01:"2017-03-25 03:01::2017-03-25 03:01:01:"2017-03-25 03:01::2017-03- 59":"device_94_via_01":"1494.52","device_90_via_01":"1490.59","device_93_via_01":"1526.38","device_3_via_01" :"1741.48","2017-03-25 04:01:59":"device_94_via_01":"1490.79","device_90_via_01":"1490.50.117","device_93_via_01":"1509.72","device_3_via_01":"1739.76","2017-03-25 05:01:59":"device_94_via_01 <3> ":"1494.81","device_90_via_01":"1490.88","device_93_via_01":"1546.64","device_3_via_01":"1740.57"-"2017-03-25 06:01:59":"device_94_via_01":"1495.83","device_90_via_01":"1491.90","device_93_via_01" :"1509.03","device_3_via_01":"1740.79"-,"2017-03-25 07:01:59":"device_94_via_01":"1496."1496."1496."1496."1496."1496."1496."1496."1496."1496.62","device_90_via_01":"1492.93","device_93_via_01":"1507.52","device_3_via_01":"1742.93","2017-03-25 08:01:59":"device_94_via_01":"1493.76","device_90_via_01":"1493.79","device_93_via_01":"1504.90","""device_3_via_01":"1744.69","2017-03-25 09:01:59":"device_94_via_01":"1494.36","device_90_via_01" :"1494.69","device_93_via_01":"1497.32","device_3_via_01":"1745.89"-,"2017-03-25 10:01:"1745.89"-,"2017-03-25 10:01:"1745.89"-,"2017-03-25 10:01:"1745.89"-,"2017-03-25 10:01:"1745.89"-,"2017-03-25 10:01::2017-03 59":"device_94_via_01":"1495.96","device_90_via_01":"1494.59","device_93_via_01":"1496.17","device_3_via_01":"17"17 48.38","2017-03-25 11:01:59":"device_94_via_01":"1497.03","device_90_via_01":"1495.28","device_94_via_01":"1497.03","device_90_via_01":"1495.28","device_94_via_01":"1497.03","device_90_via_01":"1495.28","device_94_via_01":"1497.03","device_90_via_01":"1495.28","1497.03","device_90_via_01":"1495.28","1495.2 "device_93_via_01":"1443.07","device_3_via_01":"1751.10"-,"2017-03-25 12:01:59":"device_94_via_01" :"1495.59","device_90_via_01":"1495.31","device_93_via_01":"1384.93","device_3_via_01":"1754.14","2017-03-25 13:01:59":"device_94_via_01":"1505.34","device_90_via_01":"1461.03","device_93_via_01":"1439.96","device_3_via_01":"1753.93"-`
+
+The "now" parameter does not require its rigorous use, i.e. a request validates using the "now" parameter could be as follows:
+
+>`https://hostname/api/json/tagsmanager/average/device_94_via_01,device_90_via_01,device_93_via_01,device_3_via_01/`
+
+However, if the user wishes to use the "size" parameter then to strictly use the "now" parameter, this being an example of its use together:
+
+>`https://hostname/api/json/tagsmanager/average/device_94_via_01,device_90_via_01,device_93_via_01,device_3_via_01/now/5`
 
 
