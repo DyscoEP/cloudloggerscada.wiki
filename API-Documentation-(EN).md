@@ -257,3 +257,48 @@ However, if the user wishes to use the "size" parameter then to strictly use the
 >`https://hostname/api/json/tagsmanager/average/device_94_via_01,device_90_via_01,device_93_via_01,device_3_via_01/now/5`
 
 
+In response to this request, the CloudLoggerSCADA REST API™ would yield the following response:
+
+>`"2017-03-25 09:06:04":"device_94_via_01":"1494.41","device_90_via_01":"1494.67","device_93_via_01":"A 1497.17","device_3_via_01":"1745.90","2017-03-25 10:06:04":"device_94_via_01":"1496.0 ","device_90_via_01":"1494.62","device_93_via_01":"1495.48","device_3_via_01":"1748.62","2017-03-48","device_3_via_01":"1748.62","2017-03-48","device_3_via_01":"1748.62","2017-03-48 15 11:06:04":"device_94_via_01":"1497.07","device_90_via_01":"1495.17","device_93_via_01":"1439.14" ,"device_3_via_01":"1751.31","2017-03-25 12:06:04":"device_94_via_01":"A 1495.83","device_90_via_01":"1495.38","device_93_via_01":"1385.97","device_3_via_01":"1 754.24","2017-03-25 13:06:04":"device_94_via_01":"1505.93"," device_90_via_01":"1459.00","device_93_via_01":"1439.96","device_3_via_01":"1753.93"-`
+
+This response contains 5 average samples per hour of user-set "device_number_tagname", starting from the current time into the immediate past.
+
+### Function "realtime"
+
+The "realtime" function also requires a high amount of system resources, derived from acquiring all the data of a given "device_number_tagname" in a certain period of time and returning all samples to the user.
+
+The common use of the "realtime" function for some additional system and/or interface is to generate trend graphs and/or produce statistical reports.
+
+The parameters that the user must configure to make use of the "realtime" function are as follows:
+
+   * **device_number_tagname:** indicates the number of the system "device" or "device" as well as the name of the "tagname" or "tag" from which the request intends to acquire the data, both values are concatenated with the following form: "device_number_tagname" obtaining what would be the unique path of the "tagname" or "tag", this parameter allows the use of "," as a separator between "devices_number_tagname" in such a way that the user in the same request can get the data or values of the amount of "devices_number_tagname" that it requires.
+
+   * **date_time:** indicates the start tempo of which the value will be taken for the request, it must come in the following format: Y-m-d_H:M:S (2001-12-13_00:00:00)
+
+An example of a successful request for the "tagsmanager" module using the "realtime" function is as follows:
+
+>`https://hostname/api/json/tagsmanager/realtime/device_94_via_01,device_90_via_01,device_93_via_01,device_3_via_01/2016-12-13_00:00:00`
+
+Where the CloudLoggerSCADA™ REST API would return the following response to the user:
+
+>`"2016-12-13 00:00:44":"device_94_via_01":"1566","device_90_via_01":"1566","device_93_via_01 ":"1566","device_3_via_01":"1566"-,"2016-12-13 00:02:44":"device_94_via_01":""1566","device_90_via_01":"1566","device_93_via_01":"1566","device_3_via_01":"1566"-,"2016-12-13 00:04:44":"device_94_via_01":"1565","device_90_via_01":"1565","device_93_via_01":"1565" ,"device_3_via_01":"1565","2016-12-13 00:14:44":"device_94_via_01":"1562","device_90_via_01 ":"1562","device_93_via_01":"1562","device_3_via_01":"1562","2016-12-13 00:16:44":"device_94_via_01":"1562","device_90_via_01":"1562","device_93_via_01":"1562","device_3_via_01":"15 62","2016-12-13 00:24:44":"device_94_via_01":"1560","device_90_via_01":"1560" ,"device_93_via_01":"1560","device_3_via_01":"1560"-,"2016-12-13 00:28:44":"device_94_via_016-12-13 00:28:44":"6-12-13 00:28:44":"6-12-13 00:28:44":"6-12-13 00:28:44":"6-12-13 00:28:44":":"1560","device_90_via_01":"1560","device_93_via_01":"1560","device_3_via_01":"1560","2016-12-13 00:38:44":"device_94_via_01":"1560","device_90_via_01":"1560","device_93_via_01":"156 ","device_3_via_01":"1560","2016-12-13 00:40:44":"device_94_via_01":"1559" ,"device_90_via_01":"1559","device_93_via_01":"1559","device_3_via_01":"1559"-,"2016-12-13 00:"2016-12-13 00:"2016-12-13 00::"2016-12-13 00:42:44":"device_94_via_01":"1559","device_90_via_01":"1559","device_93_via_01":"1559","device_3_via_01":"1559","2016-12-13 00:50:45":"device_94_via_01":"1563","device_90_via_01":"15 63","device_93_via_01":"1563","device_3_via_01":"1563","2016-12-13 00:52:45" :"device_94_via_01":"1563","device_90_via_01":"1563","device_93_via_01":"1563","device_3_via_01":"156 "A,"2016-12-13 01:02:45":"device_94_via_01":"1561","device_90_via_01":"1561","device_93_via_01":"1561","device_3_via_01":"1561","2016-12-13 01:04:04:2016-12-13 01:04:04:445":"device_94_via_01":"1561","device_90_via_01":"1561","device_93_via_01":"1561","device_3_via_01" :"1561"},"2016-12-13 01:08:45":...................`
+
+The CloudLoggerSCADA™ REST API displays all samples recorded on the day set by the user.
+
+The "realtime" function has wildcard parameters and are as follows:
+
+   * **now:** Using this parameter the samples are obtained based on the current time of the time the user makes the request, 24 hours into the past. The structure of the URL using the "now" parameter is as follows:
+https://hostname/api/output/tagsmanager/realtime/device_number_tagname,device_number_tagname/now
+
+   * **yesterday:** Using this parameter the samples are obtained by reference to the time of the samples being the day before the request is made. The structure of the URL using the "yesterday" parameter is as follows:
+https://hostname/api/output/tagsmanager/realtime/device_number_tagname,device_number_tagname/yesterday
+
+An example of a request using the wildcard parameter "now" is as follows:
+https://hostname/api/json/tagsmanager/realtime/device_94_via_01,device_90_via_01,device_93_via_01,device_3_via_01/now
+
+Where the CloudLoggerSCADA™ REST API would return the following response to the user:
+
+>`{"2017-03-26 11:38:46":{"device_94_via_01":"1507","device_90_via_01":"1507","device_93_via_01":"1507","device_3_via_01":"1507"},"2017-03-26 11:40:46":{"device_94_via_01":"1507","device_90_via_01":"1507","device_93_via_01":"1507","device_3_via_01":"1507"},"2017-03-26 11:42:46":{"device_94_via_01":"1507","device_90_via_01":"1507","device_93_via_01":"1507","device_3_via_01":"1507"},"2017-03-26 11:44:46":{"device_94_via_01":"1508","device_90_via_01":"1508","device_93_via_01":"1508","device_3_via_01":"1508"},"2017-03-26 11:46:46":{"device_94_via_01":"1508","device_90_via_01":"1508","device_93_via_01":"1508","device_3_via_01":"1508"},"2017-03-26 11:48:46":{"device_94_via_01":"1510","device_90_via_01":"1510","device_93_via_01":"1510","device_3_via_01":"1510"},"2017-03-26 11:50:46":{"device_94_via_01":"1510","device_90_via_01":"1510","device_93_via_01":"1510","device_3_via_01":"1510"},"2017-03-26 11:52:46":{"device_94_via_01":"1510","device_90_via_01":"1510","device_93_via_01":"1510","device_3_via_01":"1510"},"2017-03-26 11:54:46":{"device_94_via_01":"1507","device_90_via_01":"1507","device_93_via_01":"1507","device_3_via_01":"1507"},"2017-03-26 11:56:46":{"device_94_via_01":"1507","device_90_via_01":"1507","device_93_via_01":"1507","device_3_via_01":"1507"},"2017-03-26 11:58:46":{"device_94_via_01":"1510","device_90_via_01":"1510","device_93_via_01":"1510","device_3_via_01":"1510"},"2017-03-26 12:00:46":{"device_94_via_01":"1510","device_90_via_01":"1510","device_93_via_01":"1510","device_3_via_01":"1510"},"2017-03-26 12:02:46":{"device_94_via_01":"1510","device_90_via_01":"1510","device_93_via_01":"1510","device_3_via_01":"1510"},"2017-03-26 12:04:46":{"device_94_via_01":"1507","device_90_via_01":"1507","device_93_via_01":"1507","device_3_via_01":"1507"},"2017-03-26 12:06:46":{"device_94_via_01":"1507","device_90_via_01":"1507","device_93_via_01":"1507","device_3_via_01":"1507"},"2017-03-26 12:08:46":{"device_94_via_01":"1508","device_90_via_01":"1508","device_93_via_01":"1508","device_3_via_01":"1508"},"2017-03-26 12:10:46":{"device_94_via_01":"1508","device_90_via_01":"1508","device_93_via_01":"1508","device_3_via_01":"1508"},"2017-03-26 12:12:46":{"device_94_via_01":"1508","device_90_via_01":"1508","device_93_via_01":"1508","device_3_via_01":"1508"},"2017-03-26 12:14:46":{"device_94_via_01":"1`
+
+
+
