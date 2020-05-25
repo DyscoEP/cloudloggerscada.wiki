@@ -301,4 +301,145 @@ Where the CloudLoggerSCADA™ REST API would return the following response to th
 >`{"2017-03-26 11:38:46":{"device_94_via_01":"1507","device_90_via_01":"1507","device_93_via_01":"1507","device_3_via_01":"1507"},"2017-03-26 11:40:46":{"device_94_via_01":"1507","device_90_via_01":"1507","device_93_via_01":"1507","device_3_via_01":"1507"},"2017-03-26 11:42:46":{"device_94_via_01":"1507","device_90_via_01":"1507","device_93_via_01":"1507","device_3_via_01":"1507"},"2017-03-26 11:44:46":{"device_94_via_01":"1508","device_90_via_01":"1508","device_93_via_01":"1508","device_3_via_01":"1508"},"2017-03-26 11:46:46":{"device_94_via_01":"1508","device_90_via_01":"1508","device_93_via_01":"1508","device_3_via_01":"1508"},"2017-03-26 11:48:46":{"device_94_via_01":"1510","device_90_via_01":"1510","device_93_via_01":"1510","device_3_via_01":"1510"},"2017-03-26 11:50:46":{"device_94_via_01":"1510","device_90_via_01":"1510","device_93_via_01":"1510","device_3_via_01":"1510"},"2017-03-26 11:52:46":{"device_94_via_01":"1510","device_90_via_01":"1510","device_93_via_01":"1510","device_3_via_01":"1510"},"2017-03-26 11:54:46":{"device_94_via_01":"1507","device_90_via_01":"1507","device_93_via_01":"1507","device_3_via_01":"1507"},"2017-03-26 11:56:46":{"device_94_via_01":"1507","device_90_via_01":"1507","device_93_via_01":"1507","device_3_via_01":"1507"},"2017-03-26 11:58:46":{"device_94_via_01":"1510","device_90_via_01":"1510","device_93_via_01":"1510","device_3_via_01":"1510"},"2017-03-26 12:00:46":{"device_94_via_01":"1510","device_90_via_01":"1510","device_93_via_01":"1510","device_3_via_01":"1510"},"2017-03-26 12:02:46":{"device_94_via_01":"1510","device_90_via_01":"1510","device_93_via_01":"1510","device_3_via_01":"1510"},"2017-03-26 12:04:46":{"device_94_via_01":"1507","device_90_via_01":"1507","device_93_via_01":"1507","device_3_via_01":"1507"},"2017-03-26 12:06:46":{"device_94_via_01":"1507","device_90_via_01":"1507","device_93_via_01":"1507","device_3_via_01":"1507"},"2017-03-26 12:08:46":{"device_94_via_01":"1508","device_90_via_01":"1508","device_93_via_01":"1508","device_3_via_01":"1508"},"2017-03-26 12:10:46":{"device_94_via_01":"1508","device_90_via_01":"1508","device_93_via_01":"1508","device_3_via_01":"1508"},"2017-03-26 12:12:46":{"device_94_via_01":"1508","device_90_via_01":"1508","device_93_via_01":"1508","device_3_via_01":"1508"},"2017-03-26 12:14:46":{"device_94_via_01":"1`
 
 
+### Function "alarms"
+
+This function is used to obtain active alarms on the CloudLoggerSCADA™ system through the REST API and is formed as follows:
+
+>`https://hostname/api/output/tagsmanager/alarms`
+
+An example of using the "alarms" function is as follows:
+
+>`https://hostname/api/json/tagsmanager/alarms`
+
+Where the REST API would issue the following response:
+
+>`"Jolote 101 - VIA_01":"type":"ROC"`
+
+This response contains the total number of active alarms on the CloudLoggerSCADA™ system.
+
+### Function "tags"
+
+This function allows us to query the values in a specific tag by listing all the devices that contain this tag. The "tags" function also gives us by a parameter "DT" the query of the device name and the description of the tag.
+
+The URL used in the "tags" function must have the following structure:
+
+>`https://hostname/api/output/tagsmanager/tags/TagName`
+
+If we want to use the parameter "DT" the URL must be as follows:
+
+>`https://hostname/api/output/tagsmanager/tags/TagName/DT`
+
+In the above URLs, we need to:
+
+   * **"TagName":** This is the name of the tag we want to query.
+   * **"DT":** The parameter used for querying the name of devices and the description of tags.
+
+An example of using the "tags" function would be the following:
+
+>`https://192.190.42.38/api/json/tagsmanager/tags/PT_101`
+
+Where the REST API would return the following response:
+>`"IHSA. Device_1.PT_101":"840.00 psi", "IHSA. Device_2.PT_101":"134.00 psi","IHSA. Device_3.PT_101":"999424.00 psi","IHSA. Device_4.PT_101":"783.33333333333 psi","IHSA. Device_5.PT_101":"560 psi","IHSA. Device_6.PT_101":"1005 psi","IHSA. Device_7.PT_101":"1050 psi","IHSA. Device_8.PT_101":"930 psi","IHSA. Device_9.PT_101":"450 psi","IHSA. Device_16.PT_101":"0 psi", "IHSA. Device_17.PT_101":"1425 psi","IHSA. Device_18.PT_101":"1044 psi","IHSA. Device_19.PT_101":"1005 psi","IHSA. Device_20.PT_101":"1409 psi","IHSA. Device_21.PT_101":"730 psi","IHSA. Device_22.PT_101":"1741 psi","IHSA. Device_23.PT_101":"688 psi","IHSA. Device_24.PT_101":"1188 psi","IHSA. Device_25.PT_101":"770 psi","IHSA. Device_26.PT_101":"1019 psi","IHSA. Device_27.PT_101":"168.33333333333 psi","IHSA. Device_28.PT_101":"750.83333333333 psi","IHSA. Device_29.PT_101":"2250 psi","IHSA. Device_30.PT_101":"317.5 psi","IHSA. Device_31.PT_101":"352.083333333333 psi","IHSA. Device_32.PT_101":"460 psi","IHSA. Device_33.PT_101":"345.41666666667 psi","IHSA. Device_34.PT_101":"299 psi","IHSA. Device_35.PT_101":"327.91666666667 psi","IHSA. Device_36.PT_101":"745 psi","IHSA. Device_37.PT_101":"483.33333333333 psi","IHSA. Device_38.PT_101":"399 psi","IHSA. Device_39.PT_101":"300 psi", "IHSA. Device_40.PT_101":"271 psi","IHSA. Device_41.PT_101":"351.66666666667 psi","IHSA. Device_42.PT_101":"120 psi", "IHSA. Device_43.PT_101":"353.33333333333 psi","IHSA. Device_44.PT_101":"224.16666666667 psi","IHSA. Device_45.PT_101":"250 psi","IHSA. Device_46.PT_101":"316.66666666667 psi","IHSA. Device_47.PT_101":"290 psi","IHSA. Device_48.PT_101":"321.66666666667 psi","IHSA. Device_49.PT_101":"222.083333333333 psi","IHSA. Device_50.PT_101":"271 psi","IHSA. Device_51.PT_101":"210 psi","IHSA. Device_52.PT_101":"300 psi", "IHSA. Device_53.PT_101":"260 psi","IHSA. Device_54.PT_101":"294.58333333333 psi","IHSA. Device_55.PT_101":"254 psi","IHSA. Device_56.PT_101":"301 psi","IHSA. Device_57.PT_101":"285 psi","IHSA. Device_58.PT_101":"208.33333333333 psi","IHSA. Device_59.PT_101":"270.83333333333 psi","IHSA. Device_60.PT_101":"158.583333333333 psi","IHSA. Device_61.PT_101":"249.16666666667 psi","IHSA. Device_62.PT_101":"380 psi","IHSA. Device_63.PT_101":"305 psi", "IHSA. Device_64.PT_101":"212 psi","IHSA. Device_65.PT_101":"436.66666666667 psi","IHSA. Device_66.PT_101":"175 psi","IHSA. Device_67.PT_101":"201.66666666667 psi","IHSA. Device_68.PT_101":"306 psi","IHSA. Device_69.PT_101":"316 psi","IHSA. Device_70.PT_101":"188 psi","IHSA. Device_71.PT_101":"381 psi","IHSA. Device_72.PT_101":"258 psi","IHSA. Device_73.PT_101":"253.33333333333 psi","IHSA. Device_74.PT_101":"229.16666666667 psi","IHSA. Device_75.PT_101":"350.416666666667 psi","IHSA. Device_76.PT_101":"282.5 psi","IHSA. Device_77.PT_101":"275.83333333333 psi","IHSA. Device_78.PT_101":"257.083333333333 psi","IHSA. Device_79.PT_101":"236.66666666667 psi","IHSA. Device_80.PT_101":"197 psi","IHSA. Device_81.PT_101":"396.66666666667 psi","IHSA. Device_82.PT_101":"215 psi","IHSA. Device_83.PT_101":"310 psi","IHSA. Device_84.PT_101":"300 psi", "IHSA. Device_85.PT_101":"241.66666666667 psi","IHSA. Device_86.PT_101":"206 psi","IHSA. Device_87.PT_101":"180 psi","IHSA. Device_88.PT_101":"365.83333333333 psi","IHSA. Device_89.PT_101":"300.83333333333 psi","IHSA. Device_90.PT_101":"209.583333333333 psi","IHSA. Device_91.PT_101":"282.5 psi","IHSA. Device_92.PT_101":"269 psi","IHSA. Device_93.PT_101":"170 psi","IHSA. Device_94.PT_101":"248.83333333333 psi","IHSA. Device_95.PT_101":"300 psi", "IHSA. Device_96.PT_101":"302.5 psi", "IHSA. Device_97.PT_101":"204.16666666667 psi","IHSA. Device_98.PT_101":"320 psi","IHSA. Device_99.PT_101":"205 psi","IHSA. Device_100.PT_101":"231.666666666667 psi"`
+
+An example of the URL of the "tags" function using the "DT" parameter would be as follows:
+
+>`https://192.190.42.38/api/json/tagsmanager/tags/PT_101/DT`
+
+Where the REST API would return the following response:
+
+>`"IHSA. Device_1.PT_101":"id":1,"alias":"NEJO-544","tagname":"PT_101","description":"Pressure "value":"796.00","unit":"psi","IHSA. Device_2.PT_101":"id":2,"alias":"NEJO-420","tagname":"PT_101","description":"Pressure of Head","value":"134.00","unit":"psi"-,"IHSA. Device_3.PT_101":"id":3,"alias":"NEJO-430","tagname":"PT_101","description":"Presion of Head","value":"999424.00","unit":"psi","IHSA. Device_4.PT_101":"id":4,"alias":"NEJO-503","tagname":"PT_101","description":"Pressure of Head","value":"783.3333333333","unit":"psi"-,"IHSA. Device_5.PT_101":"id":5,"alias":"NEJO-513","tagname":"PT_101","description":"Pressure of Head","value":"560","unit":"psi","IHSA. Device_6.PT_101":"id":6,"alias":"NEJO-542","tagname":"PT_101","description":"Pressure of Head","value":"1005","unit":"psi","IHSA. Device_7.PT_101":"id":7,"alias":"NEJO-566","tagname":"PT_101","description":"Pressure of Head","value":"1050","unit":"psi","IHSA. Device_8.PT_101":"id":8,"alias":"NEJO-588","tagname":"PT_101","description":"Pressure of Head","value":"930","unit":"psi","IHSA. Device_9.PT_101":"id":9,"alias":"NEJO-507","tagname":"PT_101","description":"Pressure of Head","value":"450","unit":"psi","IHSA. Device_16.PT_101":"id":16,"alias":"NEJO-412","tagname":"PT_101","description":"Pressure of Head","value":"0","unit":"psi","IHSA. Device_17.PT_101":"id":17,"alias":"NEJO-34","tagname":"PT_101","description":"Pressure of Head","value":"1425","unit":"psi","IHSA. Device_18.PT_101":"id":18,"alias":"NEJO-226","tagname":"PT_101","description":"Pressure of Head","value":"1044","unit":"psi","IHSA. Device_19.PT_101":"id":19,"alias":"NEJO-334","tagname":"PT_101","description":"Pressure of Head","value":"1005","unit":"psi","IHSA. Device_20.PT_101":"id":20,"alias":"NEJO-382","tagname":"PT_101","description":"Presion of Head","value":"1409","unit":"psi","IHSA. Device_21.PT_101":"id":21,"alias":"NEJO-332","tagname":"PT_101","description":"Pressure of Head","value":"730","unit":"psi","IHSA. Device_22.PT_101":"id":22,"alias":"NEJO-331","tagname":"PT_101","description":"Pressure of Head","value":"1741","unit":"psi","IHSA. Device_23.PT_101":"id":23,"alias":"NEJO-729","tagname":"PT_101","description":"Pressure of Head","value":"688","unit":"psi","IHSA. Device_24.PT_101":"id":24,"alias":"NEJO-180","tagname":"PT_101","description":"Pressure of Head","value":"1188","unit":"psi","IHSA. Device_25.PT_101":"id":25,"alias":"NEJO-255","tagname":"PT_101","description":"Pressure of Head","value":"770","unit":"psi","IHSA. Device_26.PT_101":"id":26,"alias":"NEJO-185","tagname":"PT_101","description":"Pressure of Head","value":"1019","unit":"psi","IHSA. Device_27.PT_101":"id":27,"alias":"NEJO-394","tagname":"PT_101","description":"Pressure of Head","value":"168.33333333333","unit":"psi"-,"IHSA. Device_28.PT_101":"id":28,"alias":"NEJO-140D","tagname":"PT_101","description":"Presion of Head","value":"750.83333333333","unit":"psi"-,"IHSA. Device_29.PT_101":"id":29,"alias":"NEJO-307","tagname":"PT_101","description":"Pressure of Head","value":"2250","unit":"psi","IHSA. Device_30.PT_101":"id":30,"alias":"NEJO-328","tagname":"PT_101","description":"Pressure of Head","value":"317.5","unit":"psi","IHSA. Device_31.PT_101":"id":31,"alias":"NEJO-436","tagname":"PT_101","description":"Pressure of Head","value":"352.083333333333","unit":"psi"-,"IHSA. Device_32.PT_101":"id":32,"alias":"NEJO-58","tagname":"PT_101","description":"Pressure of Head","value":"460","unit":"psi","IHSA. Device_33.PT_101":"id":33,"alias":"NEJO-223H","tagname":"PT_101","description":"Pressure of Head","value":"345.41666666667","unit":"psi"-,"IHSA. Device_34.PT_101":"id":34,"alias":"NEJO-61","tagname":"PT_101","description":"Pressure of Head","value":"299","unit":"psi","IHSA. Device_35.PT_101":"id":35,"alias":"NEJO-178","tagname":"PT_101","description":"Pressure of Head","value":"327.91666666667","unit":"psi"-,"IHSA. Device_36.PT_101":"id":36,"alias":"NEJO-130","tagname":"PT_101","description":"Pressure of Head","value":"745","unit":"psi","IHSA. Device_37.PT_101":"id":37,"alias":"NEJO-251","tagname":"PT_101","description":"Pressure of Head","value":"483.3333333333","unit":"psi"-,"IHSA. Device_38.PT_101":"id":38,"alias":"NEJO-172","tagname":"PT_101","description":"Pressure of Head","value":"399","unit":"psi","IHSA. Device_39.PT_101":"id":39,"alias":"NEJO-28","tagname":"PT_101","description":"Pressure of Head","value":"300","unit":"psi","IHSA. Device_40.PT_101":"id":40,"alias":"NEJO-425","tagname":"PT_101","description":"Presion of Head","value":"271","unit":"psi","IHSA. Device_41.PT_101":"id":41,"alias":"NEJO-104","tagname":"PT_101","description":"Pressure of Head","value":"351.6666666667","unit":"psi"-,"IHSA. Device_42.PT_101":"id":42,"alias":"NEJO-258","tagname":"PT_101","description":"Presion of Head","value":"120","unit":"psi","IHSA. Device_43.PT_101":"id":43,"alias":"NEJO-261","tagname":"PT_101","description":"Pressure of Head","value":"353.33333333333","unit":"psi"-,"IHSA. Device_44.PT_101":"id":44,"alias":"NEJO-63","tagname":"PT_101","description":"Pressure of Head","value":"224.1666666667","unit":"psi"-,"IHSA. Device_45.PT_101":"id":45,"alias":"NEJO-302","tagname":"PT_101","description":"Pressure of Head","value":"250","unit":"psi","IHSA. Device_46.PT_101":"id":46,"alias":"NEJO-218","tagname":"PT_101","description":"Pressure of Head","value":"316.6666666667","unit":"psi"-,"IHSA. Device_47.PT_101":"id":47,"alias":"NEJO-347","tagname":"PT_101","description":"Pressure of Head","value":"290","unit":"psi","IHSA. Device_48.PT_101":"id":48,"alias":"NEJO-329","tagname":"PT_101","description":"Pressure of Head","value":"321.66666666667","unit":"psi"-,"IHSA. Device_49.PT_101":"id":49,"alias":"NEJO-395","tagname":"PT_101","description":"Pressure of Head","value":"222.083333333333","unit":"psi"-,"IHSA. Device_50.PT_101":"id":50,"alias":"NEJO-37","tagname":"PT_101","description":"Pressure of Head","value":"271","unit":"psi","IHSA. Device_51.PT_101":"id":51,"alias":"NEJO-186","tagname":"PT_101","description":"Pressure of Head","value":"210","unit":"psi","IHSA. Device_52.PT_101":"id":52,"alias":"NEJO-326","tagname":"PT_101","description":"Pressure of Head","value":"300","unit":"psi","IHSA. Device_53.PT_101":"id":53,"alias":"NEJO-253","tagname":"PT_101","description":"Pressure of Head","value":"260","unit":"psi","IHSA. Device_54.PT_101":"id":54,"alias":"NEJO-286","tagname":"PT_101","description":"Pressure of Head","value":"294.583333333333","unit":"psi"-,"IHSA. Device_55.PT_101":"id":55,"alias":"NEJO-694","tagname":"PT_101","description":"Pressure of Head","value":"254","unit":"psi","IHSA. Device_56.PT_101":"id":56,"alias":"NEJO-422","tagname":"PT_101","description":"Pressure of Head","value":"301","unit":"psi","IHSA. Device_57.PT_101":"id":57,"alias":"NEJO-290","tagname":"PT_101","description":"Pressure of Head","value":"285","unit":"psi","IHSA. Device_58.PT_101":"id":58,"alias":"NEJO-291","tagname":"PT_101","description":"Pressure of Head","value":"208.33333333333","unit":"psi"-,"IHSA. Device_59.PT_101":"id":59,"alias":"NEJO-52","tagname":"PT_101","description":"Pressure of Head","value":"270.83333333333","unit":"psi"-,"IHSA. Device_60.PT_101":"id":60,"alias":"NEJO-125D","tagname":"PT_101","description":"Pressure of Head","value":"158.583333333333","unit":"psi"-,"IHSA. Device_61.PT_101":"id":61,"alias":"NEJO-711","tagname":"PT_101","description":"Pressure of Head","value":"249.1666666667","unit":"psi"-,"IHSA. Device_62.PT_101":"id":62,"alias":"NEJO-39","tagname":"PT_101","description":"Pressure of Head","value":"380","unit":"psi","IHSA. Device_63.PT_101":"id":63,"alias":"NEJO-234","tagname":"PT_101","description":"Pressure of Head","value":"305","unit":"psi","IHSA. Device_64.PT_101":"id":64,"alias":"NEJO-54","tagname":"PT_101","description":"Pressure of Head","value":"212","unit":"psi","IHSA. Device_65.PT_101":"id":65,"alias":"NEJO-337","tagname":"PT_101","description":"Pressure of Head","value":"436.6666666667","unit":"psi"-,"IHSA. Device_66.PT_101":"id":66,"alias":"NEJO-333","tagname":"PT_101","description":"Pressure of Head","value":"175","unit":"psi","IHSA. Device_67.PT_101":"id":67,"alias":"NEJO-1","tagname":"PT_101","description":"Pressure of Head","value":"201.6666666667","unit":"psi"-,"IHSA. Device_68.PT_101":"id":68,"alias":"NEJO-229","tagname":"PT_101","description":"Pressure of Head","value":"306","unit":"psi","IHSA. Device_69.PT_101":"id":69,"alias":"NEJO-36","tagname":"PT_101","description":"Pressure of Head","value":"316","unit":"psi","IHSA. Device_70.PT_101":"id":70,"alias":"NEJO-91","tagname":"PT_101","description":"Pressure of Head","value":"188","unit":"psi","IHSA. Device_71.PT_101":"id":71,"alias":"NEJO-287","tagname":"PT_101","description":"Pressure of Head","value":"381","unit":"psi","IHSA. Device_72.PT_101":"id":72,"alias":"NEJO-340","tagname":"PT_101","description":"Pressure of Head","value":"258","unit":"psi","IHSA. Device_73.PT_101":"id":73,"alias":"NEJO-358","tagname":"PT_101","description":"Pressure of Head","value":"253.33333333333","unit":"psi"-,"IHSA. Device_74.PT_101":"id":74,"alias":"NEJO-424","tagname":"PT_101","description":"Presion of Head","value":"229.1666666667","unit":"psi"-,"IHSA. Device_75.PT_101":"id":75,"alias":"NEJO-725","tagname":"PT_101","description":"Pressure of Head","value":"350.41666666667","unit":"psi"-,"IHSA. Device_76.PT_101":"id":76,"alias":"NEJO-327H","tagname":"PT_101","description":"Pressure of Head","value":"282.5","unit":"psi"-,"IHSA. Device_77.PT_101":"id":77,"alias":"NEJO-99D","tagname":"PT_101","description":"Pressure of Head","value":"275.83333333333","unit":"psi"-,"IHSA. Device_78.PT_101":"id":78,"alias":"NEJO-256","tagname":"PT_101","description":"Pressure of Head","value":"257.083333333333","unit":"psi"-,"IHSA. Device_79.PT_101":"id":79,"alias":"NEJO-106","tagname":"PT_101","description":"Pressure of Head","value":"236.6666666667","unit":"psi"-,"IHSA. Device_80.PT_101":"id":80,"alias":"NEJO-355","tagname":"PT_101","description":"Pressure of Head","value":"197","unit":"psi","IHSA. Device_81.PT_101":"id":81,"alias":"NEJO-140","tagname":"PT_101","description":"Pressure of Head","value":"396.6666666667","unit":"psi"-,"IHSA. Device_82.PT_101":"id":82,"alias":"NEJO-213","tagname":"PT_101","description":"Pressure of Head","value":"215","unit":"psi","IHSA. Device_83.PT_101":"id":83,"alias":"NEJO-13","tagname":"PT_101","description":"Pressure of Head","value":"310","unit":"psi","IHSA. Device_84.PT_101":"id":84,"alias":"NEJO-289","tagname":"PT_101","description":"Presion of Head","value":"300","unit":"psi","IHSA. Device_85.PT_101":"id":85,"alias":"NEJO-421","tagname":"PT_101","description":"Pressure of Head","value":"241.6666666667","unit":"psi"-,"IHSA. Device_86.PT_101":"id":86,"alias":"NEJO-298","tagname":"PT_101","description":"Pressure of Head","value":"206","unit":"psi","IHSA. Device_87.PT_101":"id":87,"alias":"NEJO-49","tagname":"PT_101","description":"Pressure of Head","value":"180","unit":"psi","IHSA. Device_88.PT_101":"id":88,"alias":"NEJO-59","tagname":"PT_101","description":"Pressure of Head","value":"365.83333333333","unit":"psi"-,"IHSA. Device_89.PT_101":"id":89,"alias":"NEJO-193","tagname":"PT_101","description":"Pressure of Head","value":"300.83333333333","unit":"psi"-,"IHSA. Device_90.PT_101":"id":90,"alias":"NEJO-250","tagname":"PT_101","description":"Pressure of Head","value":"209.583333333333","unit":"psi"-,"IHSA. Device_91.PT_101":"id":91,"alias":"NEJO-184","tagname":"PT_101","description":"Pressure of Head","value":"282.5","unit":"psi"-,"IHSA. Device_92.PT_101":"id":92,"alias":"NEJO-129","tagname":"PT_101","description":"Pressure of Head","value":"269","unit":"psi","IHSA. Device_93.PT_101":"id":93,"alias":"NEJO-431","tagname":"PT_101","description":"Pressure of Head","value":"170","unit":"psi","IHSA. Device_94.PT_101":"id":94,"alias":"NEJO-362","tagname":"PT_101","description":"Pressure of Head","value":"248.83333333333","unit":"psi"-,"IHSA. Device_95.PT_101":"id":95,"alias":"NEJO-460","tagname":"PT_101","description":"Pressure of Head","value":"300","unit":"psi","IHSA. Device_96.PT_101":"id":96,"alias":"NEJO-426","tagname":"PT_101","description":"Pressure of Head","value":"302.5","unit":"psi"-,"IHSA. Device_97.PT_101":"id":97,"alias":"NEJO-352","tagname":"PT_101","description":"Pressure of Head","value":"204.1666666667","unit":"psi"-,"IHSA. Device_98.PT_101":"id":98,"alias":"NEJO-280","tagname":"PT_101","description":"Pressure of Head","value":"320","unit":"psi","IHSA. Device_99.PT_101":"id":99,"alias":"NEJO-206","tagname":"PT_101","description":"Pressure of Head","value":"205","unit":"psi","IHSA. Device_100.PT_101":"id":100,"alias":"NEJO-179","tagname":"PT_101","description":"Pressure of Head","value":"231.66666666667","unit":"psi"`
+
+These responses return the full list of devices that contain the desired tag as well as the tag values for each device.
+
+In the case of the "DT" parameter it returns the full list of devices and values of the desired tag in the same way but adding the device name and tag description.
+
+### Function "GPS"
+
+This function allows us to obtain the coordinates of the devices registered in the system that have previously been configured using CloudLoggerSCADA™. If the devices are registered but their coordinates have not been configured using CloudLoggerSCADA™ it will not be possible to query them using the REST API.
+
+The URL used in the "GPS" function must bear the following structure:
+>`https://hostname/api/output/tagsmanager/GPS/`
+
+An example of using the "GPS" function would be as follows:
+>`https://192.190.42.38/api/json/tagsmanager/GPS/`
+
+Where the REST API would return the following response:
+
+>`["Device_1":"NEJO-544","lat":"24.85087","lng":"-98.01790","Location":"http://maps.google.es/?q-2.28.01790","Location":"http://maps.google.es/?q-2.28.01790","Location":"http://maps.google.es /?q-2.2 4.85087%20-98.01790","Device_2":"NEJO-420","lat":"24.73727","lng":"-98.02097","Location":"http:-//maps.google.en/?q-24.73727%20-98.02097","Device_3":"NEJO-430","lat":"24 .74505","lng":"-98.02628","Location":"http://maps.google.en-/?q-24.74505%20-98.02628"-]`
+
+Within the response generated by the REST API we will have the coordinates of the devices as well as a URL in which by using "Google Maps" we will be able to visualize the location of these coordinates.
+
+The URL of the location in "Google Maps" issued by the API contains a format with which it is not possible to access it directly. It is necessary to make an adjustment to the diagonals "/" by converting them to only "/" or "A" for the URL to be valid and to be able to access the location.
+
+
+***
+
+
+## Module: "reports#
+
+### Function: PDF
+
+Requests for the "reports" module in PDF format must have the following structure:
+>`https://hostname/api/output/informes/reporte/device_number,device_number/DATE1%20HOUR1_DATE2%20HOUR2`
+
+Where:
+
+**_output:_** Determines the output format in which the CloudLoggerSCADA REST API™ will emit values that can be:
+
+   * json
+   * array
+   * html
+
+**_report:_** Determines the format of the report in which the CloudLoggerSCADA REST API™ will generate the desired charts and tables, these corresponding to the report formats previously created using CloudLoggerSCADA™.
+
+An example of using the "reports" module is as follows:
+>`https://hostname/api/json/informes/1/device_1,device_2/2017-07-30%2000:00:00_2017-08-01%2009:59:59`
+
+Where the REST API would issue the following response:
+•"error":false,"report":"https:-/hostname/uploads-/reports-/Presion_de_Linea_2017-07-30_00_00_00_2017-08-01_09_59_59.pdf"
+
+This response contains the report URL generated in PDF format by the CloudLoggerSCADA™ REST API.
+
+The REPORT URL issued by the API contains a format in which it is not possible to access it directly. It is necessary to make an adjustment to the diagonals "/" by converting them to only "/" or "A" for the URL to be valid and to be able to access the report.
+
+
+### Function: EXCEL
+
+Requests for the "reports" module in EXCEL format must have the following structure:
+>`https://hostname/api/outpot/informes/reporte/excel/DATE1%20HOUR1_DATE2%20HOUR2`
+
+Where:
+
+**_output:_** Determines the output format in which the CloudLoggerSCADA™ REST API will emit values that can be:
+    * json
+    * array
+    * html
+
+**_report:_** Determines the format of the report in which the CloudLoggerSCADA™ REST API will generate the desired charts and tables, these corresponding to the report formats previously created using CloudLoggerSCADA™.
+
+An example of using the "reports" module is as follows:
+>`https://hostname/api/json/informes/16/excel/2018-03-24%2014:24:00_2018-03-25%2014:24:00`
+
+Where the REST API would issue the following response:
+•"error":false,"report":"//hostname/uploads//reports-/Reporte_PEMEX_2018-03-24_14_24_00_2018-03-25_14_24_00.xlsx"
+
+This response contains the report URL generated in EXCEL format by the CloudLoggerSCADA™ REST API.
+
+The REPORT URL issued by the API contains a format in which it is not possible to access it directly. It is necessary to make an adjustment to the diagonals "/" by converting them to only "/" or "A" for the URL to be valid and to be able to access the report.
+
+
+
+***
+
+
+
+## General Considerations for Use
+The CloudLoggerSCADA™ REST API allows an unlimited and uncontrolled number of connections, so the user should consider this when designing their service, interface and/or application.
+
+It is recommended that you only make the necessary requests so as not to affect the stability of the CloudLoggerSCADA™ host system.
+
+
+***
+
+The CloudLoggerSCADA™ and Dysco is a trade mark and service mark of Dynamic Software-Based Controls. © 2017   **Dynamic Software-Based Controls**, All rights reserved.
 
