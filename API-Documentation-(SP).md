@@ -408,7 +408,7 @@ Es recomendable llevar a cabo únicamente las solicitudes necesarias a fin de no
 
 
 #### The CloudLoggerSCADA™ and Dysco is a trade mark and service mark of Dynamic Software-Based Controls.
-All other marks are the property of their respective owners. © 2017 Dynamic Software-Based Controls, All rights reserved.
+All other marks are the property of their respective owners. © 2017 **Dynamic Software-Based Controls**, All rights reserved.
 
 
 
