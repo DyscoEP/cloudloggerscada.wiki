@@ -4,7 +4,7 @@
 ***
 
 ## Introducción
-<div style="text-align: justify"> El **API REST de CloudLoggerSCADA™** es un servicio que consulta los datos de variables, dispositivos, tags, configuraciones, reportes, coordenadas entre otros, desde sistema **CloudLoggerSCADA™** utilizando una solicitud HTTP o HTTPS tipo GET (leer y consultar). 
+<div style="text-align: justify"> El API REST de CloudLoggerSCADA™ es un servicio que consulta los datos de variables, dispositivos, tags, configuraciones, reportes, coordenadas entre otros, desde sistema CloudLoggerSCADA™ utilizando una solicitud HTTP o HTTPS tipo GET (leer y consultar). 
 Las operaciones disponibles para la utilización del API REST son:
 * GET (Leer y Consultar)
 
@@ -71,9 +71,9 @@ Las solicitudes para el módulo de “tagsmanager” deben de llevar la siguient
 
 En donde:
 output: determina el formato de salida en que el API REST de CloudLoggerSCADA™ emitirá los valores que puede ser:
-   *json
-   *array
-   *html
+   * json
+   * array
+   * html
 
 
 ### Funciones Disponibles en Módulo “tagsmanager”
@@ -375,6 +375,7 @@ En donde:
    * json
    * array
    * html
+
 **_reporte:_** determina el formato del reporte en que el API REST de CloudLoggerSCADA™ generará los gráficos y tablas deseadas, estos correspondientes a los formatos de reportes previamente creados mediante CloudLoggerSCADA™.
 
 Un ejemplo de utilización del módulo “informes” es el siguiente:
